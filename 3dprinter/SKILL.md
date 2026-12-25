@@ -193,6 +193,7 @@ All scripts read the state file from `{{STATE_FILE}}` (or `$3DPRINTER_STATE`).
   profiles (see Setup) and re-run after every profile edit. ALWAYS verify a new
   slice: `grep -m1 '^; outer_wall_speed' x.gcode` → `200`,
   `grep -m1 '^; filament_max_volumetric_speed' x.gcode` → `25`.
+  - **Independently confirmed on a second AD5X setup (OrcaSlicer 2.3.1, Dec 2026)**: another agent-run AD5X pipeline (headless Orca CLI + LAN API) hit this exact trap with identical fallbacks — outer walls 60, accel 500, `filament_max_volumetric_speed = 2` — verified in the sliced G-code config dump, and converged on the same fix: bake the chain flat. One measured data point from that bench: HS PLA printed clean through a 15 mm³/s flow band and failed at 20, so the vendor chain's 25 mm³/s PLA cap looks optimistic for this hotend, at least on that unit.
 - **Headless CLI never embeds the LCD thumbnail PNG**: the gcode carries
   `; thumbnails = 140x110/PNG` but zero image bytes (`; thumbnail begin` /
   iVBOR absent) because thumbnail rendering happens in the GUI export path — so
