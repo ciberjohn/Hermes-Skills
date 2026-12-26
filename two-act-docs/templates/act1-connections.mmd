@@ -1,0 +1,24 @@
+%% Question: how does a booking reach the office, and what can the public reach?
+%% Invented example. Replace every name.
+flowchart TB
+    visitor(["Customer"])
+    guard["Web gateway<br/>public front door"]
+    subgraph office["Our systems (private)"]
+        website["Booking website<br/>limited access"]
+        staff(["Office staff"])
+        planner["Room planner"]
+        records[("Bookings")]
+    end
+    visitor -->|"asks for a room"| guard
+    guard -->|"can reach only"| website
+    website -->|"adds bookings to"| records
+    staff -->|"set opening hours in"| planner
+    planner -->|"publishes free slots to"| records
+
+    classDef open fill:#fdecea,stroke:#b3261e,color:#1f1f1f
+    classDef limited fill:#fff4d6,stroke:#9a6b00,color:#1f1f1f
+    classDef trusted fill:#e6f2ea,stroke:#1e6b3a,color:#1f1f1f
+    class visitor,guard open
+    class website limited
+    class staff,planner,records trusted
+    style office fill:#f7f7f7,stroke:#666666,color:#1f1f1f

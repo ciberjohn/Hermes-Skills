@@ -1,0 +1,32 @@
+%% Question: which account runs each service, and what can it reach?
+%% Invented example. Replace every name.
+flowchart LR
+    gw["Web gateway"]
+    subgraph host["booking server"]
+        proxy["reverse proxy"]
+        subgraph web["Runs as booking-web"]
+            site["booking-site<br/>localhost:8000"]
+        end
+        subgraph svc["Runs as booking-planner"]
+            planner["booking-planner"]
+        end
+        cache[("page cache")]
+        data[("bookings<br/>database")]
+        conf[("planner settings<br/>owner only")]
+    end
+    gw -->|"sends requests to"| proxy
+    proxy -->|"forwards to"| site
+    site -->|"writes"| cache
+    site -->|"adds rows to"| data
+    planner -->|"writes slots to"| data
+    planner -->|"reads"| conf
+
+    classDef outside fill:#fdecea,stroke:#b3261e,color:#1f1f1f
+    classDef limited fill:#fff4d6,stroke:#9a6b00,color:#1f1f1f
+    classDef trusted fill:#e6f2ea,stroke:#1e6b3a,color:#1f1f1f
+    class gw outside
+    class site,cache limited
+    class proxy,planner,data,conf trusted
+    style host fill:#f7f7f7,stroke:#666666,color:#1f1f1f
+    style web fill:#ffffff,stroke:#9a6b00,color:#1f1f1f
+    style svc fill:#ffffff,stroke:#1e6b3a,color:#1f1f1f

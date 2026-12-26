@@ -1,0 +1,15 @@
+# Rendered diagrams: keep the .mmd source, attach the PNG to the page
+*.png
+*.svg
+
+# Private files the skill creates locally: never publish these
+references/site-notes.md
+references/lessons.md
+site-notes.md
+lessons.md
+
+# Editors and OS
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
