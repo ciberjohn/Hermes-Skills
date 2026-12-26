@@ -1,9 +1,9 @@
 ---
 name: two-act-docs
-description: "Two-act Confluence/wiki: stakeholder, runbook, Mermaid."
+description: "Write a page for directors + engineers: Confluence, diagram"
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
   author: "João Silva"
   tags: "documentation, technical-writing, confluence, mermaid, diagrams, runbook"
   platforms: "linux"
