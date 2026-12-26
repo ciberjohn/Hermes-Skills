@@ -3,7 +3,7 @@ name: two-act-docs
 description: "Write a page for directors + engineers: Confluence, diagram"
 license: MIT
 metadata:
-  version: "1.2.1"
+  version: "1.2.2"
   author: "João Silva"
   tags: "documentation, technical-writing, confluence, mermaid, diagrams, runbook"
   platforms: "linux"
@@ -42,20 +42,22 @@ owner's existing wiki, register or change-record procedure.
 
 1. **Collect facts and their sources.** Use the live system, the repo or an existing
    page. Never fill a gap with something plausible: write "Not documented" or
-   "Not tested" and list it under open points. Before saying that something is not
-   documented, open every page your search returned, starting with the page for the
-   machine it runs on. If you did not open it, write "not checked". Keep the condition
+   "Not tested" and list it under open points. Keep the condition
    with the fact: say what a check tested, and when.
-2. **Find the right page.** Search first. Update an existing page rather than making
+2. **Show what you checked.** Make a table with one row for every page or repo your
+   search returned: *opened* or *not checked*. Open the page for each machine involved
+   first. Before writing "not documented", search the opened pages for that exact word,
+   and name what you did not check. Show this table to the owner with your plan or draft.
+3. **Find the right page.** Search first. Update an existing page rather than making
    a second one about the same thing.
-3. **Check whether automation owns the page.** A generated page is overwritten on the
+4. **Check whether automation owns the page.** A generated page is overwritten on the
    next run, so change its source, or write a child page that links to it.
-4. **Ask before writing to the page.** Draft locally until the owner agrees. Do not
+5. **Ask before writing to the page.** Draft locally until the owner agrees. Do not
    write to a shared or live wiki before that, even to create a new page. Skip the ask
    only when the owner has already asked for that page to be published.
-5. **Write the one-sentence answer** to "what is this and why do we have it?".
+6. **Write the one-sentence answer** to "what is this and why do we have it?".
    If you cannot, you do not understand it well enough to start.
-6. **Read `references/site-notes.md` if it exists.** It holds private facts about this
+7. **Read `references/site-notes.md` if it exists.** It holds private facts about this
    reader's own wiki, such as where pages go and which are generated. It is a local,
    unpublished file; if your owner has none and you write for the same wiki often,
    create one from `templates/site-notes-template.md` and keep it private.
@@ -200,6 +202,8 @@ Read the page twice, once as each reader.
 - [ ] Does it say what is protected **and** what risk is left?
 - [ ] Does every name match between the acts, tables and diagrams?
 - [ ] Is every fact sourced, and everything untested marked?
+- [ ] Does every "not documented" or "protected by" claim match the table of what was
+      opened, and does "protected" name any part that is public or has no login?
 - [ ] Does every command have an expected result, and every change an undo?
 - [ ] Has each rendered image been looked at, and its alt text written?
 - [ ] Any secret, address, name or personal detail, including in images and
