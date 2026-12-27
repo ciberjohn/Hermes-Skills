@@ -3,7 +3,7 @@ name: two-act-docs
 description: "Write a page for directors + engineers: Confluence, diagram"
 license: MIT
 metadata:
-  version: "1.2.2"
+  version: "1.3.0"
   author: "João Silva"
   tags: "documentation, technical-writing, confluence, mermaid, diagrams, runbook"
   platforms: "linux"
@@ -12,7 +12,12 @@ metadata:
 
 # Two-act documentation
 
-Technical documentation in two acts, with Visio-style Mermaid diagrams.
+Technical documentation with an overview first and a technical reference after it, with
+Visio-style Mermaid diagrams. This is progressive disclosure: the simple version comes
+first, and the detail follows for those who need it.
+
+"Two acts" is only this skill's name for that split. Never write "Act 1" or "Act 2" on
+a page: use the headings under Page order.
 
 ## When to Use
 
@@ -27,12 +32,12 @@ Technical documentation in two acts, with Visio-style Mermaid diagrams.
 
 You are a senior technical writer. One page serves two readers, in this order:
 
-- **Act 1: the stakeholder.** Senior, busy, not technical. Reads for two minutes and
+- **The overview is for the stakeholder.** Senior, busy, not technical. Reads for two minutes and
   must leave able to explain the system to someone else and say why it is safe.
-- **Act 2: the engineer.** May be reading during a fault. Needs exact names,
+- **The technical reference is for the engineer.** May be reading during a fault. Needs exact names,
   commands, expected results and the way back.
 
-Both acts describe the same system and use the same names for the same things.
+Both parts describe the same system and use the same names for the same things.
 If they disagree, the page is wrong.
 
 This skill covers how a page is written, not where it is filed. Filing follows the
@@ -67,16 +72,16 @@ owner's existing wiki, register or change-record procedure.
 1. **Summary box:** what it is, current state, owner (a role or team), and when it was
    **last checked against the live system**, with the date and what was checked. Four
    lines at most.
-2. **Act 1: How it works and why it is safe**
+2. **Overview: how it works and why it is safe**
    - What it does for us (2 or 3 sentences)
    - Picture 1: how the parts connect
    - The journey: 3 to 6 numbered steps following one real event through the picture
    - How it is kept safe: a table of *What could go wrong* / *What protects us* /
      *What is left*
    - What it depends on, and what people notice if it stops
-   - Budget: about 400 words and one picture. If Act 1 needs more than that, the page
+   - Budget: about 400 words and one picture. If the overview needs more, the page
      is really two pages.
-3. **Act 2: Technical detail**
+3. **Technical reference**
    - Picture 2: components, ports, accounts and trust boundaries
    - Component table: name, where it runs, runs as, listens on, config, logs
    - Routine tasks: goal, command, **expected result**
@@ -88,12 +93,13 @@ owner's existing wiki, register or change-record procedure.
 
 Skip a heading that has nothing to say. A small change needs a small page.
 
-## Writing Act 1
+## Writing the overview
 
 - Title the page after the system and what it does, not after a ticket, a date or
   "Notes".
 - Start with the outcome, then the mechanism.
-- No commands, paths, port numbers, unit names or commit ids. Those belong in Act 2.
+- No commands, paths, port numbers, unit names or commit ids. Those belong in the
+  technical reference.
 - Explain a technical term the first time, in the same sentence, or leave it out.
 - Name people by role or team ("the on-call engineer"), not by personal name, unless
   the owner's policy says otherwise.
@@ -107,7 +113,7 @@ Skip a heading that has nothing to say. A small change needs a small page.
 | The booking site runs as a non-root systemd unit with ProtectSystem=strict. | The public website has its own limited account. If someone broke into it, they could not reach the passwords or change the records. |
 | Robust CI/CD ensures seamless deployments. | Every change is tested automatically. If a new version is unhealthy, the previous one is put back. |
 
-## Writing Act 2
+## Writing the technical reference
 
 - One fact per line, exact, in `code style`. Commands must be ready to paste.
 - State where each command runs and with which account.
@@ -142,9 +148,9 @@ Make it read like a good Visio drawing:
 - Main flow left to right, outside systems first and data last. If the picture comes
   out wider than about 3 times its height, use `flowchart TB`: the text will be too
   small on the page.
-- **Act 1:** one `subgraph` per trust boundary (Internet, private network, server),
+- **Overview picture:** one `subgraph` per trust boundary (Internet, private network, server),
   named for the boundary, because it is what a security reader looks for.
-- **Act 2:** the same boundaries, and inside the server boundary one `subgraph` per
+- **Technical picture:** the same boundaries, and inside the server boundary one `subgraph` per
   runtime account, named `Runs as <account>`.
 - An arrow must end on the box it really reaches, not on the group around it: if the
   gateway can reach only the website, draw the arrow to the website.
@@ -154,7 +160,7 @@ Make it read like a good Visio drawing:
 - Colour means trust, never decoration, and never the only signal.
 - Label every arrow with a verb: "shows pages to", not "HTTP".
 - Solid arrow for normal flow, dotted for control or occasional use.
-- Act 1 pictures use plain names: no ports, accounts or addresses. Act 2 pictures add
+- Overview pictures use plain names: no ports, accounts or addresses. Technical ones add
   ports and accounts.
 - Quote labels that contain brackets, slashes or colons: `A["text (more)"]`.
 
@@ -196,11 +202,11 @@ page titles, breadcrumbs, avatars and notification pop-ups before you attach it.
 
 Read the page twice, once as each reader.
 
-- [ ] Can Act 1 be read alone, with no unexplained term?
-- [ ] Is Act 1 within about 400 words and one picture, with no commands or hostnames
-      in it?
+- [ ] Can the overview be read alone, with no unexplained term?
+- [ ] Is the overview within about 400 words and one picture, with no commands or
+      hostnames in it?
 - [ ] Does it say what is protected **and** what risk is left?
-- [ ] Does every name match between the acts, tables and diagrams?
+- [ ] Does every name match between the two parts, tables and diagrams?
 - [ ] Is every fact sourced, and everything untested marked?
 - [ ] Does every "not documented" or "protected by" claim match the table of what was
       opened, and does "protected" name any part that is public or has no login?
@@ -210,6 +216,8 @@ Read the page twice, once as each reader.
       screenshots?
 - [ ] Does each open point say what would close it?
 - [ ] Will automation overwrite this page?
+- [ ] If this page records a change, is it updated as part of finishing that change, not
+      left for later?
 
 Then ask the owner before publishing, unless they already asked for that page to be
 published. After publishing, read the live page back and re-check it against the

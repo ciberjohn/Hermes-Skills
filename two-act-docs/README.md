@@ -1,12 +1,15 @@
 # two-act-docs
 
-Technical documentation in two acts, with Visio-style Mermaid diagrams.
+Technical documentation in two parts, with Visio-style Mermaid diagrams.
 
-One page serves two readers. **Act 1** is for senior, non-technical stakeholders: what
+One page serves two readers. The **Overview** is for senior, non-technical stakeholders: what
 the system does, how the parts connect, and how it is kept safe — in about 400 words
-and one picture, with an honest line about the risk that remains. **Act 2** is for
-engineers: components, commands with their expected result, faults, and the undo for
-every change. Both acts use the same names for the same things.
+and one picture, with an honest line about the risk that remains. The **Technical
+reference** is for engineers: components, commands with their expected result, faults, and the undo for
+every change. Both parts use the same names for the same things.
+
+This is progressive disclosure: the simple version first, then the detail. "Two acts" is
+the skill's name for it and does not appear on the pages it writes.
 
 Ships two Mermaid templates built on an invented room booking system, the rules that
 make a diagram readable at page width, and a site-notes template for a private notes
@@ -77,7 +80,7 @@ that may go in site-notes.md. Then tell me the skill is ready and show me an exa
 
 | File | What it is |
 |---|---|
-| `SKILL.md` | The skill: the page order, the writing rules for each act, diagram rules, confidentiality and the pre-publish checklist |
+| `SKILL.md` | The skill: the page order, the writing rules for each part, diagram rules, confidentiality and the pre-publish checklist |
 | `README.md` | This file: prerequisites, installation, files and examples |
 | `templates/act1-connections.mmd` | Mermaid starting point for the stakeholder picture: one question, trust-boundary subgraphs, colour by trust |
 | `templates/act2-components.mmd` | Mermaid starting point for the engineer picture: accounts, ports, data stores |
@@ -111,7 +114,7 @@ Ask in plain language:
 
 ```text
 "Document the backup system in two acts"
-"Rewrite this Confluence page so a non-technical director can read Act 1"
+"Rewrite this Confluence page so a non-technical director can read the overview"
 "Draw me a diagram of how the booking flow is kept safe"
 "Review this runbook against the two-act checklist"
 ```
