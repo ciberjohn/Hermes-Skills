@@ -34,6 +34,7 @@ Once installed, the skill is available as a slash command (`/medium-story`, `/sh
 | [transcribe](transcribe/) | Local speech-to-text: transcribe audio (Dropbox links, uploads, URLs) with CrisperWhisper and commit verbatim + intended transcripts to a private GitHub repo — one dated folder per audio | Fetch → transcribe (verbatim + intended) → dated folder → git commit + push | `"transcribe this Dropbox link"` |
 | [gymcoach](gymcoach/) | Personal fitness coach for a beginner (sedentary, low flexibility, 50+). Coaches via Discord — analyses gym photos, builds progressive plans | photo analysis → phased plan → track | `"gymcoach"` |
 | [joplin-brain](joplin-brain/) | Self-filing second brain on Joplin: capture anything into INBOX in under ten seconds, file it on a schedule with a deterministic classifier, and answer with grounded retrieval from your own notes | Capture → daily FILER (dry-run default) → grounded ASK → AGENT LOG | `"save this to my second brain"` |
+| [data-brokers](data-brokers/) | Data-broker removal requests with owner-only approval: the agent proposes, you approve on a web dashboard, a self-hosted app sends. Ships in dry run | Propose → approve → send → track | `"data brokers"` |
 
 ### Alternative: Install via Skills Hub CLI (Advanced)
 
@@ -111,6 +112,7 @@ Hermes-Skills/
 ├── gymcoach/                    # Personal fitness coach skill
 ├── joplin-brain/                # Self-filing second brain on Joplin
 ├── uk-business-consultant/      # UK business consultant skill
+├── data-brokers/                # Data-broker removal with owner-only approval (skill + app)
 ├── templates/                # Shared templates
 │   └── persona-template.md   # Writing voice template
 └── scripts/                  # Shared scripts

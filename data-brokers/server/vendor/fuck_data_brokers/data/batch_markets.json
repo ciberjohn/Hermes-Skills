@@ -1,0 +1,4631 @@
+{
+  "countries": {
+    "AD": "Andorra",
+    "AE": "United Arab Emirates",
+    "AF": "Afghanistan",
+    "AG": "Antigua and Barbuda",
+    "AI": "Anguilla",
+    "AL": "Albania",
+    "AM": "Armenia",
+    "AO": "Angola",
+    "AQ": "Antarctica",
+    "AR": "Argentina",
+    "AS": "American Samoa",
+    "AT": "Austria",
+    "AU": "Australia",
+    "AW": "Aruba",
+    "AX": "Aland Islands",
+    "AZ": "Azerbaijan",
+    "BA": "Bosnia and Herzegovina",
+    "BB": "Barbados",
+    "BD": "Bangladesh",
+    "BE": "Belgium",
+    "BF": "Burkina Faso",
+    "BG": "Bulgaria",
+    "BH": "Bahrain",
+    "BI": "Burundi",
+    "BJ": "Benin",
+    "BL": "Saint Barthelemy",
+    "BM": "Bermuda",
+    "BN": "Brunei",
+    "BO": "Bolivia",
+    "BQ": "Bonaire, Sint Eustatius and Saba",
+    "BR": "Brazil",
+    "BS": "Bahamas",
+    "BT": "Bhutan",
+    "BV": "Bouvet Island",
+    "BW": "Botswana",
+    "BY": "Belarus",
+    "BZ": "Belize",
+    "CA": "Canada",
+    "CC": "Cocos (Keeling) Islands",
+    "CD": "Democratic Republic of the Congo",
+    "CF": "Central African Republic",
+    "CG": "Republic of the Congo",
+    "CH": "Switzerland",
+    "CI": "Ivory Coast",
+    "CK": "Cook Islands",
+    "CL": "Chile",
+    "CM": "Cameroon",
+    "CO": "Colombia",
+    "CR": "Costa Rica",
+    "CU": "Cuba",
+    "CV": "Cabo Verde",
+    "CW": "Curacao",
+    "CX": "Christmas Island",
+    "CY": "Cyprus",
+    "CZ": "Czechia",
+    "DE": "Germany",
+    "DJ": "Djibouti",
+    "DK": "Denmark",
+    "DM": "Dominica",
+    "DO": "Dominican Republic",
+    "DZ": "Algeria",
+    "EC": "Ecuador",
+    "EE": "Estonia",
+    "EG": "Egypt",
+    "EH": "Western Sahara",
+    "ER": "Eritrea",
+    "ES": "Spain",
+    "ET": "Ethiopia",
+    "FI": "Finland",
+    "FJ": "Fiji",
+    "FK": "Falkland Islands",
+    "FM": "Micronesia",
+    "FO": "Faroe Islands",
+    "FR": "France",
+    "GA": "Gabon",
+    "GB": "United Kingdom",
+    "GD": "Grenada",
+    "GE": "Georgia",
+    "GF": "French Guiana",
+    "GG": "Guernsey",
+    "GH": "Ghana",
+    "GI": "Gibraltar",
+    "GL": "Greenland",
+    "GM": "Gambia",
+    "GN": "Guinea",
+    "GP": "Guadeloupe",
+    "GQ": "Equatorial Guinea",
+    "GR": "Greece",
+    "GS": "South Georgia and the South Sandwich Islands",
+    "GT": "Guatemala",
+    "GU": "Guam",
+    "GW": "Guinea-Bissau",
+    "GY": "Guyana",
+    "HM": "Heard Island and McDonald Islands",
+    "HN": "Honduras",
+    "HR": "Croatia",
+    "HT": "Haiti",
+    "HU": "Hungary",
+    "ID": "Indonesia",
+    "IE": "Ireland",
+    "IL": "Israel",
+    "IM": "Isle of Man",
+    "IN": "India",
+    "IO": "British Indian Ocean Territory",
+    "IQ": "Iraq",
+    "IR": "Iran",
+    "IS": "Iceland",
+    "IT": "Italy",
+    "JE": "Jersey",
+    "JM": "Jamaica",
+    "JO": "Jordan",
+    "JP": "Japan",
+    "KE": "Kenya",
+    "KG": "Kyrgyzstan",
+    "KH": "Cambodia",
+    "KI": "Kiribati",
+    "KM": "Comoros",
+    "KN": "Saint Kitts and Nevis",
+    "KP": "North Korea",
+    "KR": "South Korea",
+    "KW": "Kuwait",
+    "KY": "Cayman Islands",
+    "KZ": "Kazakhstan",
+    "LA": "Laos",
+    "LB": "Lebanon",
+    "LC": "Saint Lucia",
+    "LI": "Liechtenstein",
+    "LK": "Sri Lanka",
+    "LR": "Liberia",
+    "LS": "Lesotho",
+    "LT": "Lithuania",
+    "LU": "Luxembourg",
+    "LV": "Latvia",
+    "LY": "Libya",
+    "MA": "Morocco",
+    "MC": "Monaco",
+    "MD": "Moldova",
+    "ME": "Montenegro",
+    "MF": "Saint Martin",
+    "MG": "Madagascar",
+    "MH": "Marshall Islands",
+    "MK": "North Macedonia",
+    "ML": "Mali",
+    "MM": "Myanmar",
+    "MN": "Mongolia",
+    "MP": "Northern Mariana Islands",
+    "MQ": "Martinique",
+    "MR": "Mauritania",
+    "MS": "Montserrat",
+    "MT": "Malta",
+    "MU": "Mauritius",
+    "MV": "Maldives",
+    "MW": "Malawi",
+    "MX": "Mexico",
+    "MY": "Malaysia",
+    "MZ": "Mozambique",
+    "NA": "Namibia",
+    "NC": "New Caledonia",
+    "NE": "Niger",
+    "NF": "Norfolk Island",
+    "NG": "Nigeria",
+    "NI": "Nicaragua",
+    "NL": "Netherlands",
+    "NO": "Norway",
+    "NP": "Nepal",
+    "NR": "Nauru",
+    "NU": "Niue",
+    "NZ": "New Zealand",
+    "OM": "Oman",
+    "PA": "Panama",
+    "PE": "Peru",
+    "PF": "French Polynesia",
+    "PG": "Papua New Guinea",
+    "PH": "Philippines",
+    "PK": "Pakistan",
+    "PL": "Poland",
+    "PM": "Saint Pierre and Miquelon",
+    "PN": "Pitcairn",
+    "PR": "Puerto Rico",
+    "PS": "Palestine",
+    "PT": "Portugal",
+    "PW": "Palau",
+    "PY": "Paraguay",
+    "QA": "Qatar",
+    "RE": "Reunion",
+    "RO": "Romania",
+    "RS": "Serbia",
+    "RU": "Russia",
+    "RW": "Rwanda",
+    "SA": "Saudi Arabia",
+    "SB": "Solomon Islands",
+    "SC": "Seychelles",
+    "SD": "Sudan",
+    "SE": "Sweden",
+    "SG": "Singapore",
+    "SH": "Saint Helena",
+    "SI": "Slovenia",
+    "SJ": "Svalbard and Jan Mayen",
+    "SK": "Slovakia",
+    "SL": "Sierra Leone",
+    "SM": "San Marino",
+    "SN": "Senegal",
+    "SO": "Somalia",
+    "SR": "Suriname",
+    "SS": "South Sudan",
+    "ST": "Sao Tome and Principe",
+    "SV": "El Salvador",
+    "SX": "Sint Maarten",
+    "SY": "Syrian Arab Republic",
+    "SZ": "Eswatini",
+    "TC": "Turks and Caicos Islands",
+    "TD": "Chad",
+    "TF": "French Southern Territories",
+    "TG": "Togo",
+    "TH": "Thailand",
+    "TJ": "Tajikistan",
+    "TK": "Tokelau",
+    "TL": "Timor-Leste",
+    "TM": "Turkmenistan",
+    "TN": "Tunisia",
+    "TO": "Tonga",
+    "TR": "Turkey",
+    "TT": "Trinidad and Tobago",
+    "TV": "Tuvalu",
+    "TZ": "Tanzania",
+    "UA": "Ukraine",
+    "UG": "Uganda",
+    "UM": "United States Minor Outlying Islands",
+    "US": "United States",
+    "UY": "Uruguay",
+    "UZ": "Uzbekistan",
+    "VA": "Vatican City",
+    "VC": "Saint Vincent and the Grenadines",
+    "VE": "Venezuela",
+    "VG": "British Virgin Islands",
+    "VI": "U.S. Virgin Islands",
+    "VN": "Vietnam",
+    "VU": "Vanuatu",
+    "WF": "Wallis and Futuna",
+    "WS": "Samoa",
+    "XK": "Kosovo",
+    "YE": "Yemen",
+    "YT": "Mayotte",
+    "ZA": "South Africa",
+    "ZM": "Zambia",
+    "ZW": "Zimbabwe"
+  },
+  "places": {
+    "albania": "AL",
+    "argentina": "AR",
+    "australia": "AU",
+    "austria": "AT",
+    "bahamas": "BS",
+    "barbados": "BB",
+    "belize": "BZ",
+    "bhutan": "BT",
+    "bosnia_herzegovina": "BA",
+    "brazil": "BR",
+    "chile": "CL",
+    "colombia": "CO",
+    "costa_rica": "CR",
+    "dominican_republic": "DO",
+    "ecuador": "EC",
+    "el_salvador": "SV",
+    "france": "FR",
+    "guatemala": "GT",
+    "guyana": "GY",
+    "honduras": "HN",
+    "india": "IN",
+    "israel": "IL",
+    "jamaica": "JM",
+    "japan": "JP",
+    "kosovo": "XK",
+    "mexico": "MX",
+    "moldova": "MD",
+    "montenegro": "ME",
+    "nepal": "NP",
+    "netherlands": "NL",
+    "new_zealand": "NZ",
+    "nicaragua": "NI",
+    "north_macedonia": "MK",
+    "panama": "PA",
+    "paraguay": "PY",
+    "peru": "PE",
+    "philippines": "PH",
+    "serbia": "RS",
+    "singapore": "SG",
+    "south_africa": "ZA",
+    "south_korea": "KR",
+    "spain": "ES",
+    "suriname": "SR",
+    "sweden": "SE",
+    "switzerland": "CH",
+    "thailand": "TH",
+    "trinidad_tobago": "TT",
+    "turkey": "TR",
+    "uk": "GB",
+    "ukraine": "UA",
+    "uruguay": "UY",
+    "vietnam": "VN"
+  },
+  "providers": {
+    "ca-1052": {
+      "name": "Lusha Systems, Inc",
+      "sources": [
+        {
+          "markets": [
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BV",
+            "BW",
+            "BY",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CO",
+            "CR",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DE",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DZ",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IO",
+            "IQ",
+            "IS",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NI",
+            "NL",
+            "NO",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RO",
+            "RS",
+            "RU",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "SS",
+            "ST",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TR",
+            "TT",
+            "TV",
+            "TZ",
+            "UA",
+            "UG",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "XK",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ],
+          "note": "Published business-contact counts by country.",
+          "url": "https://www.lusha.com/data/"
+        }
+      ]
+    },
+    "more-1819-mi-lar": {
+      "name": "1819 miðlar",
+      "sources": [
+        {
+          "markets": [
+            "IS"
+          ],
+          "url": "https://1819.is/um/fyrirtaekid/medferd-personuupplysinga/"
+        }
+      ]
+    },
+    "more-192-com": {
+      "name": "192.com Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.192.com/info/privacy-policy/"
+        }
+      ]
+    },
+    "more-acxiom-deutschland": {
+      "name": "Acxiom Deutschland GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/"
+        }
+      ]
+    },
+    "more-address-base-kg": {
+      "name": "Address-Base GmbH & Co. KG",
+      "sources": [
+        {
+          "markets": [
+            "AT",
+            "CH",
+            "DE"
+          ],
+          "url": "https://www.address-base.de/"
+        }
+      ]
+    },
+    "more-address-scoop": {
+      "name": "Address Scoop",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Search of addresses across the United States.",
+          "url": "https://www.addressscoop.com/faq/"
+        }
+      ]
+    },
+    "more-addresspoint-ab": {
+      "name": "AddressPoint AB",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://www.adressandring.se/info/addresspoint"
+        }
+      ]
+    },
+    "more-addressvitt-s-r-l": {
+      "name": "Addressvitt S.r.l.",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.addressvitt.it/avviso-agli-abbonati-al-telefono/"
+        }
+      ]
+    },
+    "more-adpublisher-ag": {
+      "name": "adpublisher AG",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.adpublisher.com/"
+        }
+      ]
+    },
+    "more-adress-se": {
+      "name": "Adress.se",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://adress.se/"
+        }
+      ]
+    },
+    "more-adresskontor": {
+      "name": "Adresskontor GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.firmenliste.net/datenschutz.php"
+        }
+      ]
+    },
+    "more-adressleverant-ren": {
+      "name": "Adressleverantören",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://adressleverantoren.se/adresser-till-privatpersoner/"
+        }
+      ]
+    },
+    "more-affilyads-b-v-uk-freebies": {
+      "name": "AffilyAds B.V. (UK Freebies)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://affilyads.com/privacy-policy/"
+        }
+      ]
+    },
+    "more-aged-solar-leads": {
+      "enforce_market": true,
+      "name": "Aged Solar Leads",
+      "sources": [
+        {
+          "markets": [
+            "US-CA",
+            "US-CO",
+            "US-CT",
+            "US-UT",
+            "US-VA"
+          ],
+          "note": "The supplement for five states reports actual collection and sale of consumer lists to solar marketers.",
+          "url": "https://agedsolarleads.com/privacy-policy/"
+        }
+      ]
+    },
+    "more-aimon-s-r-l": {
+      "name": "Aimon S.r.l.",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://aimon.it/noleggio-liste/"
+        }
+      ]
+    },
+    "more-allpeople": {
+      "name": "AllPeople",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "State-by-state search directory.",
+          "url": "https://allpeople.com/"
+        }
+      ]
+    },
+    "more-alumni-us": {
+      "enforce_market": true,
+      "instructions": "Find your own profile, select its photo and paste the full profile link into the removal form. Skip this if you have no listing.",
+      "name": "Alumni US",
+      "sources": [
+        {
+          "markets": [
+            "US-DC"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/american_university-8059-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-IN"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/ball_state_universit-8331-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-IA",
+            "US-MN"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/bethel_seminary-st_p-23352-year-2016-2020"
+        },
+        {
+          "markets": [
+            "US-MA"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/boston_college-8458-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-MI"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/central_michigan_uni-8599-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-NC",
+            "US-SC"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/clemson_university-9362-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-WA"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/embry-riddle_aeronau-8086-year-2019-2020"
+        },
+        {
+          "markets": [
+            "US-AZ",
+            "US-OH",
+            "US-OK"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/everest_college-phoe-22226-year-2016-2020"
+        },
+        {
+          "markets": [
+            "US-IL",
+            "US-TX"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/full_sail_university-10049-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-GA"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/kennesaw_state_unive-8168-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-FL",
+            "US-PA"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/northcentral_univers-11143-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-NM"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/the_university_of_ne-8899-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-NJ",
+            "US-VA"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/tufts_university-8525-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-NY"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/university_at_albany-9027-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-AL"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/university_of_alabam-7744-year-2018-2022"
+        },
+        {
+          "markets": [
+            "US-AR"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/university_of_arkans-21965-year-2019-2022"
+        },
+        {
+          "markets": [
+            "US-CA"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/university_of_califo-7953-year-2019-2021"
+        },
+        {
+          "markets": [
+            "US-OR"
+          ],
+          "note": "Multiple alumni profile locations name this state or DC. School addresses alone are excluded.",
+          "url": "https://alumnius.net/university_of_oregon-9208-year-2017"
+        }
+      ]
+    },
+    "more-amazinghiring": {
+      "enforce_market": true,
+      "instructions": "Choose erasure in the data subject form. The form asks for a work email. Use one you control that matches your profile.",
+      "name": "AmazingHiring, Inc.",
+      "sources": [
+        {
+          "markets": [
+            "BE",
+            "BG",
+            "CH",
+            "CZ",
+            "DE",
+            "DK",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GR",
+            "HU",
+            "IE",
+            "IT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SE"
+          ],
+          "note": "Twenty countries with positive counts in the 2021 candidate location chart. Historical data only.",
+          "url": "https://amazinghiring.com/blog/how-hard-is-it-to-hire-a-female-senior-software-engineer-in-europe"
+        }
+      ]
+    },
+    "more-arounddeal": {
+      "name": "AroundDeal",
+      "sources": [
+        {
+          "markets": [
+            "AF",
+            "AU",
+            "BD",
+            "BN",
+            "BT",
+            "CK",
+            "FJ",
+            "FM",
+            "ID",
+            "IN",
+            "JP",
+            "KH",
+            "KI",
+            "KP",
+            "KR",
+            "LA",
+            "LK",
+            "MH",
+            "MM",
+            "MN",
+            "MV",
+            "MY",
+            "NC",
+            "NP",
+            "NU",
+            "NZ",
+            "PG",
+            "PH",
+            "PK",
+            "PW",
+            "SB",
+            "SG",
+            "TH",
+            "TL",
+            "TO",
+            "TV",
+            "VN",
+            "VU"
+          ],
+          "note": "Published contact counts for Asia and the Pacific.",
+          "url": "https://www.arounddeal.com/blog/unlocking-sales-and-marketing-success-in-the-asia-pacific-region"
+        }
+      ]
+    },
+    "more-assertiva-tecnologia-da-informacao-ltda": {
+      "name": "Assertiva Tecnologia da Informacao Ltda",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://assertiva.com.br/plataforma/localize-dados/"
+        }
+      ]
+    },
+    "more-assurland": {
+      "name": "Assurland",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.assurland.com/donnees-personnelles.html"
+        }
+      ]
+    },
+    "more-aura-media-group-youroffers": {
+      "name": "Aura Media Group Limited (YourOffers)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.auramediagroup.co.uk/privacy-policy.html"
+        }
+      ]
+    },
+    "more-avanci": {
+      "name": "AVANCI",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.avanci.fr/expertises/data-activation/acquisition/calculette-btoc/"
+        }
+      ]
+    },
+    "more-axesor-axesor-conocer-para-decidir-s-a-u": {
+      "name": "Axesor (Axesor Conocer para Decidir, S.A.U.)",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.axesor.es/bases-datos-marketing/multicanal-particulares"
+        }
+      ]
+    },
+    "more-az-direct": {
+      "name": "AZ Direct GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.az-direct.com/site/multichannel-marketing-produkte/postalische-werbung"
+        }
+      ]
+    },
+    "more-az-direct-ag": {
+      "name": "AZ Direct AG",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://www.az-direct.ch/faq-fuer-konsumentinnen"
+        }
+      ]
+    },
+    "more-az-direct-sterreich": {
+      "name": "AZ Direct Österreich GmbH",
+      "sources": [
+        {
+          "markets": [
+            "AT"
+          ],
+          "url": "https://at.az-direct.com/links/datenschutz-adressverlag"
+        }
+      ]
+    },
+    "more-b2b-datamart": {
+      "name": "B2B DataMart",
+      "sources": [
+        {
+          "markets": [
+            "IN"
+          ],
+          "url": "https://b2bdata.co.in/about"
+        }
+      ]
+    },
+    "more-b2b-datenbank-de": {
+      "name": "B2B-Datenbank.de",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.b2b-datenbank.de/"
+        }
+      ]
+    },
+    "more-b2bhint": {
+      "name": "B2BHint",
+      "sources": [
+        {
+          "markets": [
+            "MX"
+          ],
+          "url": "https://b2bhint.com/es/data-sources/mexico--155"
+        }
+      ]
+    },
+    "more-batchdata-entree": {
+      "name": "BatchData (Entree, LLC)",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Nationwide property coverage across all 50 states.",
+          "url": "https://batchdata.io/blog/best-real-estate-data-apis-2026-complete-comparison-guide"
+        }
+      ]
+    },
+    "more-bayparcels-com": {
+      "name": "BayParcels.com",
+      "sources": [
+        {
+          "markets": [
+            "US-MA"
+          ],
+          "url": "https://www.bayparcels.com/"
+        }
+      ]
+    },
+    "more-bedirect-kg": {
+      "name": "beDirect GmbH & Co. KG",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.bedirect-online.de/datenschutz/"
+        }
+      ]
+    },
+    "more-beleader": {
+      "name": "Beleader",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://beleader.com/es/base-de-datos/particulares"
+        }
+      ]
+    },
+    "more-bigdatacorp": {
+      "name": "BigDataCorp",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://bigdatacorp.com.br/plataforma/pessoas/"
+        }
+      ]
+    },
+    "more-binary-house-coresignal": {
+      "enforce_market": true,
+      "instructions": "Use the request form for your own public LinkedIn profile. It asks for a profile URL, email and US residency status. Skip if you have no matching profile.",
+      "name": "Binary House LLC (Coresignal)",
+      "sources": [
+        {
+          "markets": [
+            "AE",
+            "AL",
+            "AR",
+            "AT",
+            "AU",
+            "BD",
+            "BE",
+            "BG",
+            "BR",
+            "CA",
+            "CH",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "DO",
+            "EG",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GD",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IN",
+            "IR",
+            "IT",
+            "KE",
+            "KR",
+            "LB",
+            "LU",
+            "LV",
+            "MA",
+            "ME",
+            "MK",
+            "NA",
+            "NG",
+            "NL",
+            "NO",
+            "PK",
+            "PL",
+            "PT",
+            "QA",
+            "RO",
+            "RS",
+            "RU",
+            "SA",
+            "SE",
+            "SK",
+            "TH",
+            "TN",
+            "TR",
+            "UA",
+            "UY"
+          ],
+          "note": "Positive employee counts by country in the published Zalando data sample. Unlocated records and US totals cannot establish a state.",
+          "url": "https://coresignal.com/discover/retail/germany/"
+        }
+      ]
+    },
+    "more-blue-volt-marketing-uk-best-offers": {
+      "name": "Blue Volt Marketing Ltd (UK Best Offers)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://ukbestoffers.co.uk/privacy.php"
+        }
+      ]
+    },
+    "more-bpost-sa": {
+      "name": "bpost SA",
+      "sources": [
+        {
+          "markets": [
+            "BE"
+          ],
+          "url": "https://www.bpost.be/en/data-supply"
+        }
+      ]
+    },
+    "more-brekiadata-s-l": {
+      "name": "Brekiadata, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.brekiadata.com/"
+        }
+      ]
+    },
+    "more-byndle": {
+      "name": "Byndle",
+      "sources": [
+        {
+          "markets": [
+            "NO"
+          ],
+          "url": "https://byndle.no/personvern"
+        }
+      ]
+    },
+    "more-caci": {
+      "name": "CACI Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.caci.co.uk/data-privacy/privacy-policy/"
+        }
+      ]
+    },
+    "more-callapp-software": {
+      "enforce_market": true,
+      "instructions": "Enter only your own listed number with its country code on CallApp. Confirm the unlisting using the email from CallApp.",
+      "name": "CallApp Software Ltd.",
+      "sources": [
+        {
+          "markets": [
+            "BR",
+            "CO",
+            "ES",
+            "FR",
+            "GB",
+            "GT",
+            "IL",
+            "IN",
+            "IT",
+            "MX",
+            "MY",
+            "SA",
+            "ZA"
+          ],
+          "note": "Countries listed in the reverse number directory. Only unlist your own local number.",
+          "url": "https://callapp.com/lobby"
+        },
+        {
+          "markets": [
+            "US-CA"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-619"
+        },
+        {
+          "markets": [
+            "US-CT"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-203"
+        },
+        {
+          "markets": [
+            "US-FL"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-407"
+        },
+        {
+          "markets": [
+            "US-GA"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-404"
+        },
+        {
+          "markets": [
+            "US-IN"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-317"
+        },
+        {
+          "markets": [
+            "US-MA"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-617"
+        },
+        {
+          "markets": [
+            "US-MI"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-248"
+        },
+        {
+          "markets": [
+            "US-MN"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-612"
+        },
+        {
+          "markets": [
+            "US-MS"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-662"
+        },
+        {
+          "markets": [
+            "US-NC"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-919"
+        },
+        {
+          "markets": [
+            "US-NH"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-603"
+        },
+        {
+          "markets": [
+            "US-NJ"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-201"
+        },
+        {
+          "markets": [
+            "US-NV"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-702"
+        },
+        {
+          "markets": [
+            "US-NY"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-516"
+        },
+        {
+          "markets": [
+            "US-OH"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-614"
+        },
+        {
+          "markets": [
+            "US-VA"
+          ],
+          "note": "Published area code with results in this state. Check that your own number belongs to the listed area.",
+          "url": "https://callapp.com/country/us/1-540"
+        }
+      ]
+    },
+    "more-callersmart": {
+      "name": "CallerSmart",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "US directory with states and DC in its search selector.",
+          "url": "https://www.callersmart.com"
+        }
+      ]
+    },
+    "more-camerdata-s-a": {
+      "name": "Camerdata, S.A.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.camerdata.es/avisoLegal"
+        }
+      ]
+    },
+    "more-canada-pages": {
+      "name": "Canada Pages",
+      "sources": [
+        {
+          "markets": [
+            "CA"
+          ],
+          "url": "https://www.canadapages.com/reverse-lookup.html"
+        },
+        {
+          "markets": [
+            "CA-QC"
+          ],
+          "url": "https://www.canadapages.com/wp/qc/quebec/"
+        }
+      ]
+    },
+    "more-capaneo": {
+      "name": "Capaneo GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://capaneo.de/b2c/"
+        }
+      ]
+    },
+    "more-capency-rekkolt-dqe": {
+      "name": "CAPENCY (Rekkolt, DQE)",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.rekkolt.com/megabase-location-enrichissement"
+        }
+      ]
+    },
+    "more-choose-leads": {
+      "name": "Choose Leads Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.chooseleads.co.uk/img/2025/03/privacy_policy.pdf"
+        }
+      ]
+    },
+    "more-clean-energy-consulting": {
+      "name": "Clean Energy Consulting",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.offertegratis.com/informativaCessione"
+        }
+      ]
+    },
+    "more-cleanlist-interact-direct": {
+      "name": "Cleanlist (Interact Direct, Inc.)",
+      "sources": [
+        {
+          "markets": [
+            "CA"
+          ],
+          "url": "https://cleanlist.ca/solutions/consumer-prospecting/"
+        }
+      ]
+    },
+    "more-clever-big-data": {
+      "name": "Clever Big Data",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.cleverbigdata.com/notre-offre/fichiers-b2c/"
+        }
+      ]
+    },
+    "more-click-laboratories-click-labs-group": {
+      "name": "Click Laboratories Limited (Click Labs Group)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://clicklabsgroup.com/privacy-policy"
+        }
+      ]
+    },
+    "more-cohaga-ag": {
+      "name": "cohaga AG",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://cohaga.ch/leadhub/"
+        }
+      ]
+    },
+    "more-colorado-resident-directory": {
+      "name": "Colorado Resident Directory",
+      "sources": [
+        {
+          "markets": [
+            "US-CO"
+          ],
+          "url": "https://www.coloradoresidentdirectory.com/"
+        }
+      ]
+    },
+    "more-conexum-pty": {
+      "name": "Conexum Pty Ltd",
+      "sources": [
+        {
+          "markets": [
+            "AU",
+            "NZ"
+          ],
+          "url": "https://conexum.com.au/data-rental-products/"
+        }
+      ]
+    },
+    "more-contatus": {
+      "name": "Contatus",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://contatus.net.br/comprar-mailing"
+        }
+      ]
+    },
+    "more-coregistros-s-l-u": {
+      "name": "Coregistros, S.L.U.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.coregistros.com/comprar-base-de-datos/"
+        }
+      ]
+    },
+    "more-corpdata": {
+      "name": "Corpdata Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.corpdata.co.uk/about-us-privacy-statement"
+        }
+      ]
+    },
+    "more-cotality-australia-rp-data-pty-formerly-corelogic": {
+      "name": "Cotality Australia (RP Data Pty Ltd, formerly CoreLogic)",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://www.cotality.com/au/legal/privacy-policy"
+        }
+      ]
+    },
+    "more-cotality-nz-corelogic-nz-formerly-corelogic": {
+      "name": "Cotality NZ (CoreLogic NZ Limited, formerly CoreLogic)",
+      "sources": [
+        {
+          "markets": [
+            "NZ"
+          ],
+          "url": "https://www.cotality.com/nz/legal/privacy-policy"
+        }
+      ]
+    },
+    "more-courtrec-com": {
+      "name": "CourtRec.com",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "US directory with states and DC in its search selector.",
+          "url": "https://www.courtrec.com"
+        }
+      ]
+    },
+    "more-creative-flow": {
+      "name": "Creative Flow Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.creative-flow.co.uk/privacy-policy/"
+        }
+      ]
+    },
+    "more-creditsafe-uk-trace": {
+      "name": "Creditsafe (UK Trace)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.creditsafe.com/gb/en/credit-risk/compliance/tracing-investigation.html"
+        }
+      ]
+    },
+    "more-criminalregistry-org": {
+      "name": "CriminalRegistry.org",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "US directory with states and DC in its search selector.",
+          "url": "https://criminalregistry.org"
+        }
+      ]
+    },
+    "more-d2-media-grp-uk-getyaoffers": {
+      "name": "D2 Media Grp Uk Ltd (GetYaOffers)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://getyaoffers.co.uk/privacy-policy.html"
+        }
+      ]
+    },
+    "more-data-bubble-consultancy": {
+      "name": "Data Bubble Consultancy Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://databubble.co.uk/b2c-data/"
+        }
+      ]
+    },
+    "more-data-hq": {
+      "name": "Data HQ Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://datahq.co.uk/legal/privacy-notice-for-business-database"
+        }
+      ]
+    },
+    "more-data-iq": {
+      "name": "Data-IQ",
+      "sources": [
+        {
+          "markets": [
+            "NZ"
+          ],
+          "url": "https://data-iq.co.nz/privacy-policy/"
+        }
+      ]
+    },
+    "more-data-locator-group-consumer-lifestyles-surveys-uk": {
+      "name": "Data Locator Group Ltd (Consumer Lifestyles, Surveys.co.uk)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.surveys.co.uk/docs/privacypolicy_surveys.pdf"
+        }
+      ]
+    },
+    "more-data-mailing-unidata-servi-os-processamento-de-dados-ltda": {
+      "name": "Data Mailing (Unidata Serviços Processamento de Dados Ltda.)",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.datamailing.com.br/"
+        }
+      ]
+    },
+    "more-data-mixx-dml-connect": {
+      "name": "Data Mixx Limited (DML Connect)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://dmlconnect.com/privacy-policy"
+        }
+      ]
+    },
+    "more-data-od-data-on-demand": {
+      "name": "Data OD Ltd (Data on Demand)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://dataondemand.co.uk/privacy-policy/"
+        }
+      ]
+    },
+    "more-data-partnership-tdp-agency": {
+      "name": "The Data Partnership Ltd (TDP Agency)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://tdp.agency/privacy-policy/"
+        }
+      ]
+    },
+    "more-data-solutions-australia-pty": {
+      "name": "Data Solutions Australia Pty Limited",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://dsadata.com.au/privacy/"
+        }
+      ]
+    },
+    "more-databroker": {
+      "name": "Databroker Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.data-broker.co.uk/frequently-asked-questions/"
+        }
+      ]
+    },
+    "more-datacentric-accumin-intelligence-s-l-u": {
+      "name": "Datacentric (ACCUMIN INTELLIGENCE, S.L.U.)",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.datacentric.es/bases-de-datos-telefonos-particulares/"
+        }
+      ]
+    },
+    "more-datagma": {
+      "name": "Datagma",
+      "sources": [
+        {
+          "markets": [
+            "BE",
+            "DE",
+            "ES",
+            "GB",
+            "IT",
+            "NL"
+          ],
+          "note": "Countries named for direct mobile coverage.",
+          "url": "https://datagma.com/en/phone-finder"
+        }
+      ]
+    },
+    "more-dataleadsupply": {
+      "name": "DataLeadSupply",
+      "sources": [
+        {
+          "markets": [
+            "TH"
+          ],
+          "url": "https://dataleadsupply.com/en/th/"
+        }
+      ]
+    },
+    "more-datatrac": {
+      "name": "Datatrac Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.datatrac.co.uk/privacy-policy"
+        }
+      ]
+    },
+    "more-datavanta": {
+      "name": "Datavanta",
+      "sources": [
+        {
+          "markets": [
+            "IN"
+          ],
+          "url": "https://datavanta.in/databases/b2b-and-b2c-database"
+        }
+      ]
+    },
+    "more-dateas": {
+      "name": "Dateas",
+      "sources": [
+        {
+          "markets": [
+            "AR"
+          ],
+          "url": "https://www.dateas.com/es/servicios/buscar-personas"
+        },
+        {
+          "markets": [
+            "PY"
+          ],
+          "note": "Published graduation directory in Paraguay.",
+          "url": "https://www.dateas.com/es/explore/titulacion-grado-posgrado-paraguay"
+        }
+      ]
+    },
+    "more-dbs-datamarketing": {
+      "name": "DBS Datamarketing Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://dbsdata.co.uk/trading-business-and-consumer-data/"
+        }
+      ]
+    },
+    "more-dds-marketing-direct-data-squad": {
+      "name": "DDS Marketing Ltd (Direct Data Squad)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://directdatasquad.com/wp-content/uploads/2026/07/DDSMDDS-DATA-PROTECTION-PRIVACY-POLICY-JAN-2021.pdf"
+        }
+      ]
+    },
+    "more-deutsche-post-direkt": {
+      "name": "Deutsche Post Direkt GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.deutschepost.de/de/d/deutsche-post-direkt/consumer-adressen.html"
+        }
+      ]
+    },
+    "more-direct100": {
+      "name": "Direct100",
+      "sources": [
+        {
+          "markets": [
+            "ES",
+            "PT"
+          ],
+          "note": "Published mobile contact list coverage in Portugal and Spain.",
+          "url": "https://www.direct100.mobi/"
+        }
+      ]
+    },
+    "more-directline-holdings": {
+      "name": "Directline Holdings",
+      "sources": [
+        {
+          "markets": [
+            "ZA"
+          ],
+          "url": "https://www.dlhsa.co.za/opt-out.html"
+        }
+      ]
+    },
+    "more-dm-data": {
+      "name": "DM Data Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.dmdata.co.uk/policies/dm-data-privacy-policy.pdf"
+        }
+      ]
+    },
+    "more-dmsales": {
+      "name": "DMSales",
+      "sources": [
+        {
+          "markets": [
+            "PL"
+          ],
+          "url": "https://dmsales.com/konsumenckie-bazy-danych-b2c/"
+        }
+      ]
+    },
+    "more-dpit": {
+      "name": "DPIT GmbH",
+      "sources": [
+        {
+          "markets": [
+            "AT"
+          ],
+          "url": "https://dp-it.at/datenschutz/"
+        }
+      ]
+    },
+    "more-drunk-drivers-drunkdrivers-org": {
+      "enforce_market": true,
+      "instructions": "Only request removal for a page about you. Follow the contact instructions on the site with your full name and the full listing URL.",
+      "name": "Drunk Drivers (drunkdrivers.org)",
+      "sources": [
+        {
+          "markets": [
+            "US-AL"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-alabama-al/"
+        },
+        {
+          "markets": [
+            "US-AR"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-arkansas-ar/"
+        },
+        {
+          "markets": [
+            "US-AZ"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-arizona-az/"
+        },
+        {
+          "markets": [
+            "US-CA"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-california-ca/"
+        },
+        {
+          "markets": [
+            "US-CO"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-colorado-co/"
+        },
+        {
+          "markets": [
+            "US-FL"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-florida-fl/"
+        },
+        {
+          "markets": [
+            "US-GA"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-georgia-ga/"
+        },
+        {
+          "markets": [
+            "US-IA"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-iowa-ia/"
+        },
+        {
+          "markets": [
+            "US-ID"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/dui-records-search-idaho-id/"
+        },
+        {
+          "markets": [
+            "US-IL"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-illinois-il/"
+        },
+        {
+          "markets": [
+            "US-IN"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-indiana-in/"
+        },
+        {
+          "markets": [
+            "US-KS"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-kansas-ks/"
+        },
+        {
+          "markets": [
+            "US-KY"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-kentucky-ky/"
+        },
+        {
+          "markets": [
+            "US-LA"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-louisiana-la/"
+        },
+        {
+          "markets": [
+            "US-MD"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-maryland-md/"
+        },
+        {
+          "markets": [
+            "US-ME"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-maine-me/"
+        },
+        {
+          "markets": [
+            "US-MI"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-michigan-mi/"
+        },
+        {
+          "markets": [
+            "US-MN"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-minnesota-mn/"
+        },
+        {
+          "markets": [
+            "US-MO"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-missouri-mo/"
+        },
+        {
+          "markets": [
+            "US-MS"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-mississippi-ms/"
+        },
+        {
+          "markets": [
+            "US-MT"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-montana-mt/"
+        },
+        {
+          "markets": [
+            "US-NC"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-north-carolina-nc/"
+        },
+        {
+          "markets": [
+            "US-ND"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-north-dakota-nd/"
+        },
+        {
+          "markets": [
+            "US-NE"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-nebraska-ne/"
+        },
+        {
+          "markets": [
+            "US-NH"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-new-hampshire-nh/"
+        },
+        {
+          "markets": [
+            "US-NJ"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-new-jersey-nj/"
+        },
+        {
+          "markets": [
+            "US-NM"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-new-mexico-nm/"
+        },
+        {
+          "markets": [
+            "US-NV"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-nevada-nv/"
+        },
+        {
+          "markets": [
+            "US-OH"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-ohio-oh/"
+        },
+        {
+          "markets": [
+            "US-OK"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-oklahoma-ok/"
+        },
+        {
+          "markets": [
+            "US-OR"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-oregon-or/"
+        },
+        {
+          "markets": [
+            "US-PA"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-pennsylvania-pa/"
+        },
+        {
+          "markets": [
+            "US-SC"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-south-carolina-sc/"
+        },
+        {
+          "markets": [
+            "US-TN"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-tennessee-tn/"
+        },
+        {
+          "markets": [
+            "US-TX"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-texas-tx/"
+        },
+        {
+          "markets": [
+            "US-UT"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-utah-ut/"
+        },
+        {
+          "markets": [
+            "US-VA"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-virginia-va/"
+        },
+        {
+          "markets": [
+            "US-WI"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-wisconsin-wi/"
+        },
+        {
+          "markets": [
+            "US-WV"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-west-virginia-wv/"
+        },
+        {
+          "markets": [
+            "US-WY"
+          ],
+          "note": "State arrest directory with selected counties.",
+          "url": "https://drunkdrivers.org/arrested-for-drunk-driving-in-wyoming-wy/"
+        }
+      ]
+    },
+    "more-dun-bradstreet-czech-republic-and-slovakia": {
+      "name": "Dun & Bradstreet Czech Republic and Slovakia",
+      "sources": [
+        {
+          "markets": [
+            "CZ"
+          ],
+          "url": "https://www.dnb.com/content/dam/web/int/czechia/legal/vseobecne-informace-o-ochrane-osobnich-udaju.pdf"
+        }
+      ]
+    },
+    "more-dun-bradstreet-denmark": {
+      "name": "Dun & Bradstreet (Denmark)",
+      "sources": [
+        {
+          "markets": [
+            "DK"
+          ],
+          "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html"
+        }
+      ]
+    },
+    "more-dun-bradstreet-deutschland": {
+      "name": "Dun & Bradstreet Deutschland GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.dnb.com/content/dam/web/int/de/misc/pdfs/DnB-DSGVO-Auskunftsdatenbestand-DE-2024_07_X3.pdf"
+        }
+      ]
+    },
+    "more-dun-bradstreet-finland-oy": {
+      "name": "Dun & Bradstreet Finland Oy",
+      "sources": [
+        {
+          "markets": [
+            "FI"
+          ],
+          "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystieto-ja-henkilomarkkinointirekisterin-tietosuojaseloste.html"
+        }
+      ]
+    },
+    "more-dun-bradstreet-norway-as": {
+      "name": "Dun & Bradstreet Norway AS",
+      "sources": [
+        {
+          "markets": [
+            "NO"
+          ],
+          "url": "https://www.dnb.com/no/hvorfor-dnb/data-transparens/personvern-privat.html"
+        }
+      ]
+    },
+    "more-edictalys-optinplay": {
+      "name": "EDICTALYS (OptinPlay)",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.optinplay.com/fichier-email-btoc-location.html"
+        }
+      ]
+    },
+    "more-ediscom-s-p-a": {
+      "name": "Ediscom S.p.A.",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.ediscom.it/privacy.htm"
+        }
+      ]
+    },
+    "more-egentic": {
+      "enforce_market": true,
+      "name": "eGENTIC GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE",
+            "ES",
+            "FR",
+            "GB",
+            "IT",
+            "SE"
+          ],
+          "note": "Named lead markets also documented in the published comparison of consumer campaign participation.",
+          "url": "https://www.egentic.com/en/"
+        }
+      ]
+    },
+    "more-elenchi-telefonici-s-r-l": {
+      "name": "Elenchi Telefonici S.r.l.",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.indirizzi.it/liste_b2c.asp"
+        }
+      ]
+    },
+    "more-emailmovers": {
+      "name": "Emailmovers Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://emailmovers.com/"
+        }
+      ]
+    },
+    "more-epsilon-international-uk-abacus": {
+      "name": "Epsilon International UK Ltd (Abacus)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://legal.epsilon.com/abacus/services-privacy-policy"
+        }
+      ]
+    },
+    "more-equifax-australia-marketing-services-pty": {
+      "name": "Equifax Australia Marketing Services Pty Limited",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://www.donotcontact.com.au"
+        }
+      ]
+    },
+    "more-esb-connect-opt-me-in": {
+      "name": "ESB Connect Limited (Opt-Me-In)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://opt-me-in.com/privacy-policy/"
+        }
+      ]
+    },
+    "more-experian-australia-pty-marketing-services": {
+      "name": "Experian Australia Pty Ltd (marketing services)",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://experian.com.au/consumer-information-portal/consumer-rights"
+        }
+      ]
+    },
+    "more-experian-uk-marketing-services": {
+      "name": "Experian Limited (UK marketing services)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.experian.co.uk/privacy/consumer-information-portal/using-data/personal-data/"
+        }
+      ]
+    },
+    "more-fabian-wolf-data-services": {
+      "name": "Fabian Wolf – Data Services",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://adressbar.de/datenschutz-anfrage/"
+        }
+      ]
+    },
+    "more-findmugshots": {
+      "name": "FindMugshots",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "US directory with states and DC in its search selector.",
+          "url": "https://www.findmugshots.com"
+        }
+      ]
+    },
+    "more-firmen-radar-ug-haftungsbeschr-nkt": {
+      "name": "Firmen-Radar UG (haftungsbeschränkt)",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.firmen-radar.de/datenschutz"
+        }
+      ]
+    },
+    "more-first-locate-uk-tracegenie": {
+      "name": "First Locate UK Limited (Tracegenie)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.tracegenie.com/privacy.html"
+        }
+      ]
+    },
+    "more-floridaparcels-com": {
+      "name": "FloridaParcels.com",
+      "sources": [
+        {
+          "markets": [
+            "US-FL"
+          ],
+          "url": "https://floridaparcels.com/"
+        }
+      ]
+    },
+    "more-fonecta": {
+      "name": "Fonecta",
+      "sources": [
+        {
+          "markets": [
+            "FI"
+          ],
+          "url": "https://tuki.fonecta.com/tietosuojaseloste"
+        }
+      ]
+    },
+    "more-foryou-s-r-l": {
+      "name": "Foryou S.r.l.",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.foryouweb.it/liste-contatti-privati-per-telemarketing/"
+        }
+      ]
+    },
+    "more-frescodata": {
+      "name": "FrescoData LLC",
+      "sources": [
+        {
+          "markets": [
+            "TH"
+          ],
+          "url": "https://www.frescodata.com/mailing-lists-and-email-lists-by-countries/thailand/"
+        },
+        {
+          "markets": [
+            "VN"
+          ],
+          "url": "https://www.frescodata.com/mailing-lists-and-email-lists-by-countries/vietnam/"
+        }
+      ]
+    },
+    "more-gb-group-gbg": {
+      "name": "GB Group plc (GBG)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.gbgplc.com/legal-and-regulatory/products-and-services-privacy-policy-1/"
+        }
+      ]
+    },
+    "more-gemini-direct-marketing-solutions": {
+      "name": "GEMINI DIRECT marketing solutions GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://geminidirect.de/agb"
+        }
+      ]
+    },
+    "more-geno-media-circle": {
+      "name": "Geno Media Circle GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.geno-media-circle.de/datenschutz.php"
+        }
+      ]
+    },
+    "more-geomatic-a-s": {
+      "name": "Geomatic A/S",
+      "sources": [
+        {
+          "markets": [
+            "DK"
+          ],
+          "url": "https://www.geomatic.dk/cookie-og-persondatapolitik"
+        }
+      ]
+    },
+    "more-getya-marketing-management-fzco-datamembership": {
+      "name": "GetYa Marketing Management FZCO (DataMembership)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://datamembership.com/privacy.php"
+        }
+      ]
+    },
+    "more-gladiknow": {
+      "name": "GladIKnow",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "State-by-state search directory.",
+          "url": "https://gladiknow.com/opt-out"
+        }
+      ]
+    },
+    "more-global-group-tda-germany": {
+      "name": "Global Group TDA Germany GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://cdn.prod.website-files.com/699dc238abf2cf5dff7dae8d/69dce64efcf059f076cb6d96_global-group-datenschutzhinweise-personen-mai-2024.pdf"
+        }
+      ]
+    },
+    "more-globo-digital-s-l": {
+      "name": "Globo Digital, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://globodigitalagency.com/"
+        }
+      ]
+    },
+    "more-habitatpresto": {
+      "name": "Habitatpresto",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.habitatpresto.com/mentions-legales"
+        }
+      ]
+    },
+    "more-hofstetter-partners-direct-ag": {
+      "name": "Hofstetter Partners Direct AG",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://www.hofstetter-partners.ch/adressdatenbanken/privatadressen/"
+        }
+      ]
+    },
+    "more-iberinform-internacional-s-a-u": {
+      "name": "Iberinform Internacional, S.A.U.",
+      "sources": [
+        {
+          "markets": [
+            "ES",
+            "PT"
+          ],
+          "url": "https://www.iberinform.es/gdpr"
+        }
+      ]
+    },
+    "more-id4me-pty": {
+      "name": "iD4me Pty Ltd",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "note": "Australian state and regional coverage.",
+          "url": "https://id4me.biz/faq"
+        },
+        {
+          "markets": [
+            "NZ"
+          ],
+          "note": "Published homeowner contact coverage in New Zealand.",
+          "url": "https://id4me.biz/nztesting"
+        }
+      ]
+    },
+    "more-idaia-easyfichiers-cartegie": {
+      "name": "IDAIA (EasyFichiers, Cartegie)",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.easyfichiers.com/fr/politique-de-donnees-personnelles"
+        }
+      ]
+    },
+    "more-india-biz-data": {
+      "name": "India Biz Data",
+      "sources": [
+        {
+          "markets": [
+            "IN"
+          ],
+          "url": "https://www.indiabizdata.com/database-category/business-database/"
+        }
+      ]
+    },
+    "more-info": {
+      "name": "Company.info",
+      "sources": [
+        {
+          "markets": [
+            "NL"
+          ],
+          "url": "https://companyinfo.nl/privacy/privacy-dataverwerking/"
+        }
+      ]
+    },
+    "more-infoempresa-europa-s-l": {
+      "name": "Infoempresa Europa, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.infoempresa.com/es-es/es/privacidad"
+        }
+      ]
+    },
+    "more-informa-d-b-s-a-u": {
+      "name": "INFORMA D&B, S.A.U.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.informa.es/marketing-ventas/bases-de-datos-de-particulares"
+        }
+      ]
+    },
+    "more-infoservice-i-kalmar-ab": {
+      "name": "Infoservice i Kalmar AB",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://infoserviceab.se/print-och-tryckeri/adresserad-direktreklam/adr-till-privatpersoner/"
+        }
+      ]
+    },
+    "more-inside-lead": {
+      "name": "Inside Lead GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.inside-lead.com/"
+        }
+      ]
+    },
+    "more-interfon-adress": {
+      "name": "interfon adress GmbH",
+      "sources": [
+        {
+          "markets": [
+            "AT"
+          ],
+          "url": "https://interfon-adress.de/entscheider-in-oesterreich/"
+        },
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://interfon-adress.de/entscheider-in-der-schweiz/"
+        },
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://interfon-adress.de/datenschutzerklaerung-adressverlag/"
+        }
+      ]
+    },
+    "more-iper-direkte-as": {
+      "name": "Iper Direkte AS",
+      "sources": [
+        {
+          "markets": [
+            "NO"
+          ],
+          "url": "https://iper.no/gdpr-policy/"
+        }
+      ]
+    },
+    "more-isoskele": {
+      "name": "ISOSKELE",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://isoskele.fr/politique-de-confidentialite/"
+        }
+      ]
+    },
+    "more-itl": {
+      "name": "ITL",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.itl.fr/service/prospection/fichier-prospect/"
+        }
+      ]
+    },
+    "more-j-hf": {
+      "name": "Já hf.",
+      "sources": [
+        {
+          "markets": [
+            "IS"
+          ],
+          "url": "https://um.ja.is/skraning-hja-ja-og-medferd-personuupplysinga"
+        }
+      ]
+    },
+    "more-judyrecords": {
+      "name": "judyrecords",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Nationwide US court search.",
+          "url": "https://www.judyrecords.com/info"
+        }
+      ]
+    },
+    "more-justdial": {
+      "name": "Justdial",
+      "sources": [
+        {
+          "markets": [
+            "IN"
+          ],
+          "url": "https://www.justdial.com/privacy-policy"
+        }
+      ]
+    },
+    "more-k-nzlerbachmann-directmarketing-ag": {
+      "name": "KünzlerBachmann Directmarketing AG",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://kbdirect.ch/asset/files/KBDM_Datenschutzerkl%C3%A4rung_DE.pdf"
+        }
+      ]
+    },
+    "more-kaspr": {
+      "name": "Kaspr",
+      "sources": [
+        {
+          "markets": [
+            "DE",
+            "ES",
+            "FR",
+            "GB"
+          ],
+          "note": "Business email and phone contact markets named by Kaspr.",
+          "url": "https://www.kaspr.io/fr/blog/cognism-acquiert-le-leader-de-la-prospection-commerciale-kaspr"
+        }
+      ]
+    },
+    "more-kerko": {
+      "name": "Kerko",
+      "sources": [
+        {
+          "markets": [
+            "XK"
+          ],
+          "url": "https://kerko.com/en/blog/te-dhenat-personale-dhe-publike"
+        }
+      ]
+    },
+    "more-kompass-international-sasu": {
+      "name": "Kompass International SASU",
+      "sources": [
+        {
+          "markets": [
+            "AE",
+            "AM",
+            "AR",
+            "AT",
+            "AU",
+            "AZ",
+            "BE",
+            "BG",
+            "BR",
+            "BY",
+            "CA",
+            "CH",
+            "CO",
+            "CZ",
+            "DE",
+            "DK",
+            "DZ",
+            "EG",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GE",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IN",
+            "IR",
+            "IT",
+            "JP",
+            "KG",
+            "KR",
+            "LB",
+            "LU",
+            "LV",
+            "MA",
+            "MC",
+            "MD",
+            "MX",
+            "NL",
+            "NO",
+            "NZ",
+            "PE",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SA",
+            "SE",
+            "SG",
+            "SI",
+            "SK",
+            "TH",
+            "TN",
+            "TR",
+            "UA",
+            "VN",
+            "ZA"
+          ],
+          "note": "Country catalogues of the Kompass business directory. The data policy describes executive and professional contacts.",
+          "url": "https://www.solutions.kompass.com/faqs/"
+        }
+      ]
+    },
+    "more-la-poste": {
+      "name": "La Poste",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.laposte.fr/professionnel/media-relationnel/solutions-ciblage"
+        }
+      ]
+    },
+    "more-latch-media": {
+      "name": "Latch Media Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://latchmedia.co.uk/privacy"
+        }
+      ]
+    },
+    "more-latest-mailing-database": {
+      "name": "Latest Mailing Database",
+      "sources": [
+        {
+          "markets": [
+            "BT"
+          ],
+          "url": "https://www.latestdatabase.com/bhutan-email-lists"
+        },
+        {
+          "markets": [
+            "TH"
+          ],
+          "url": "https://www.latestdatabase.com/thailand-email-list"
+        },
+        {
+          "markets": [
+            "VN"
+          ],
+          "url": "https://www.latestdatabase.com/vietnam-email-lists"
+        }
+      ]
+    },
+    "more-lead-lists-jbcc-enterprises-pty": {
+      "name": "Lead Lists (JBCC Enterprises Pty Ltd)",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://leadlists.com.au/privacy-policy/"
+        }
+      ]
+    },
+    "more-leadit-online-nordic-ab": {
+      "name": "Leadit Online Nordic AB",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://leadit-online.se/adressregister-privatpersoner/"
+        }
+      ]
+    },
+    "more-leadsblue-leadsblue-com": {
+      "name": "LeadsBlue (leadsblue.com)",
+      "sources": [
+        {
+          "markets": [
+            "AE",
+            "AL",
+            "AR",
+            "AT",
+            "AU",
+            "BD",
+            "BE",
+            "BR",
+            "CA",
+            "CH",
+            "CO",
+            "CR",
+            "CZ",
+            "DE",
+            "DK",
+            "EC",
+            "EG",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GR",
+            "HN",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IR",
+            "IS",
+            "IT",
+            "JP",
+            "KR",
+            "KZ",
+            "LK",
+            "LU",
+            "LV",
+            "MX",
+            "MY",
+            "NL",
+            "NO",
+            "NZ",
+            "PH",
+            "PK",
+            "PL",
+            "PT",
+            "RO",
+            "RU",
+            "SA",
+            "SE",
+            "SG",
+            "SI",
+            "TG",
+            "TH",
+            "TR",
+            "TZ",
+            "UA",
+            "UY",
+            "ZA"
+          ],
+          "note": "Consumer databases listed separately for these countries.",
+          "url": "https://leadsblue.com/sales-leads/buy-consumer-email-list-and-sales-leads/"
+        },
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Business databases for all 50 US states.",
+          "url": "https://leadsblue.com/shop/"
+        },
+        {
+          "markets": [
+            "BG",
+            "BH",
+            "BY",
+            "CL",
+            "CY",
+            "EE",
+            "GH",
+            "HR",
+            "KW",
+            "LB",
+            "LT",
+            "MA",
+            "ME",
+            "MT",
+            "OM",
+            "PE",
+            "QA",
+            "RS"
+          ],
+          "note": "Business contact databases listed by country.",
+          "url": "https://leadsblue.com/sales-leads/buy-business-email-list-and-sales-leads/"
+        }
+      ]
+    },
+    "more-leadsetu": {
+      "name": "LeadSetu",
+      "sources": [
+        {
+          "markets": [
+            "IN"
+          ],
+          "url": "https://leadsetu.io/data/decision-makers"
+        }
+      ]
+    },
+    "more-legendmarketing": {
+      "name": "Legendmarketing GmbH",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://www.legendmarketing.ch/leads-und-adressdaten/b2c-leads-und-adressdaten/b2c-telefonnummern-fuer-dsg-konformes-telefonmarketing/"
+        }
+      ]
+    },
+    "more-licensedata": {
+      "name": "LicenseData",
+      "sources": [
+        {
+          "markets": [
+            "US-CA"
+          ],
+          "url": "https://www.californialicensing.org/privacy"
+        }
+      ]
+    },
+    "more-list-factory-pty": {
+      "name": "List Factory Pty Ltd",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://listfactory.com.au/privacy-policy/"
+        }
+      ]
+    },
+    "more-list-sa": {
+      "name": "List SA",
+      "sources": [
+        {
+          "markets": [
+            "ZA"
+          ],
+          "url": "https://listsa.co.za/"
+        }
+      ]
+    },
+    "more-live-data-solutions": {
+      "name": "Live Data Solutions",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.livedata-solutions.com/politique-de-confidentialite"
+        }
+      ]
+    },
+    "more-lloyd-james-media-resident": {
+      "name": "Lloyd James Media Ltd (RESIDENT)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.lloydjames.com/Dc/lloyd-james-media-privacy-policy.pdf"
+        }
+      ]
+    },
+    "more-local-crime-news-united-reporting": {
+      "name": "Local Crime News (United Reporting)",
+      "sources": [
+        {
+          "markets": [
+            "US-CA"
+          ],
+          "url": "https://www.localcrimenews.com/welcome/city/"
+        }
+      ]
+    },
+    "more-market-espace": {
+      "name": "Market Espace",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.marketespace.fr/vie-privee/"
+        }
+      ]
+    },
+    "more-marketing-lists": {
+      "name": "Marketing Lists Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "note": "Published UK Companies House prospect data.",
+          "url": "https://www.marketinglists.co.uk/"
+        }
+      ]
+    },
+    "more-marketing-punch-offerx-active-you": {
+      "name": "Marketing Punch Ltd (OfferX, Active You)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.activeyou.co.uk/documents/privacy"
+        }
+      ]
+    },
+    "more-marknadsinformation-analys-mia-ab": {
+      "name": "Marknadsinformation Analys MIA AB",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://www.dnb.com/sv-se/varfor-dnb/dataskydd/personuppgifter/personuppgifter-mia.html"
+        }
+      ]
+    },
+    "more-media-gvp": {
+      "name": "Media GVP Ltd",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.thetopwinners.eu/informativa.php"
+        }
+      ]
+    },
+    "more-media-information-systems-deutschland": {
+      "name": "Media Information Systems Deutschland GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.mediainformationsystems.de"
+        }
+      ]
+    },
+    "more-mediaposte": {
+      "name": "MEDIAPOSTE",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.mediaposte.fr/solutions/location-base-donnees-postales-btob-btoc/"
+        }
+      ]
+    },
+    "more-meydis-s-l": {
+      "name": "Meydis, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.meydis.com/marketing-directo/alquiler-bases-de-datos/"
+        }
+      ]
+    },
+    "more-miqado-baysync-solutions-s-l": {
+      "name": "Miqado (Baysync Solutions S.L.)",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.miqado.com/es/alquiler-bases-de-datos/"
+        }
+      ]
+    },
+    "more-mkd-groupe": {
+      "name": "MKD Groupe",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://mkdgroupe.com/fichiers-btoc/"
+        }
+      ]
+    },
+    "more-moltsets": {
+      "name": "MoltSets",
+      "sources": [
+        {
+          "markets": [
+            "AD",
+            "AL",
+            "AT",
+            "AX",
+            "BA",
+            "BE",
+            "BG",
+            "BY",
+            "CH",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FO",
+            "FR",
+            "GB",
+            "GG",
+            "GI",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IM",
+            "IS",
+            "IT",
+            "JE",
+            "LI",
+            "LT",
+            "LU",
+            "LV",
+            "MC",
+            "MD",
+            "ME",
+            "MK",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "RS",
+            "RU",
+            "SE",
+            "SI",
+            "SJ",
+            "SK",
+            "SM",
+            "UA",
+            "VA",
+            "XK"
+          ],
+          "note": "Published professional profile counts by country.",
+          "url": "https://moltsets.com/our-data/global-coverage/europe/"
+        },
+        {
+          "markets": [
+            "AF",
+            "AS",
+            "AU",
+            "BD",
+            "BN",
+            "BT",
+            "CC",
+            "CK",
+            "CX",
+            "FJ",
+            "FM",
+            "GU",
+            "HM",
+            "ID",
+            "IN",
+            "JP",
+            "KG",
+            "KH",
+            "KI",
+            "KP",
+            "KR",
+            "KZ",
+            "LA",
+            "LK",
+            "MH",
+            "MM",
+            "MN",
+            "MP",
+            "MV",
+            "MY",
+            "NC",
+            "NF",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PN",
+            "PW",
+            "SB",
+            "SG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TO",
+            "TV",
+            "UM",
+            "UZ",
+            "VN",
+            "VU",
+            "WF",
+            "WS"
+          ],
+          "note": "Published professional profile counts by country.",
+          "url": "https://moltsets.com/our-data/global-coverage/asia-pacific/"
+        },
+        {
+          "markets": [
+            "AG",
+            "AI",
+            "AR",
+            "AW",
+            "BB",
+            "BL",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BV",
+            "BZ",
+            "CL",
+            "CO",
+            "CR",
+            "CU",
+            "CW",
+            "DM",
+            "DO",
+            "EC",
+            "FK",
+            "GD",
+            "GF",
+            "GP",
+            "GS",
+            "GT",
+            "GY",
+            "HN",
+            "HT",
+            "JM",
+            "KN",
+            "KY",
+            "LC",
+            "MF",
+            "MQ",
+            "MS",
+            "MX",
+            "NI",
+            "PA",
+            "PE",
+            "PR",
+            "PY",
+            "SR",
+            "SV",
+            "SX",
+            "TC",
+            "TT",
+            "UY",
+            "VC",
+            "VE",
+            "VG",
+            "VI"
+          ],
+          "note": "Published professional profile counts by country.",
+          "url": "https://moltsets.com/our-data/global-coverage/latin-america/"
+        },
+        {
+          "markets": [
+            "AE",
+            "AM",
+            "AO",
+            "AZ",
+            "BF",
+            "BH",
+            "BI",
+            "BJ",
+            "BW",
+            "CD",
+            "CF",
+            "CG",
+            "CI",
+            "CM",
+            "CV",
+            "CY",
+            "DJ",
+            "DZ",
+            "EG",
+            "EH",
+            "ER",
+            "ET",
+            "GA",
+            "GE",
+            "GH",
+            "GM",
+            "GN",
+            "GQ",
+            "GW",
+            "IL",
+            "IO",
+            "IQ",
+            "IR",
+            "JO",
+            "KE",
+            "KM",
+            "KW",
+            "LB",
+            "LR",
+            "LS",
+            "LY",
+            "MA",
+            "MG",
+            "ML",
+            "MR",
+            "MU",
+            "MW",
+            "MZ",
+            "NA",
+            "NE",
+            "NG",
+            "OM",
+            "PS",
+            "QA",
+            "RE",
+            "RW",
+            "SA",
+            "SC",
+            "SD",
+            "SH",
+            "SL",
+            "SN",
+            "SO",
+            "SS",
+            "ST",
+            "SY",
+            "SZ",
+            "TD",
+            "TF",
+            "TG",
+            "TN",
+            "TR",
+            "TZ",
+            "UG",
+            "YE",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ],
+          "note": "Published professional profile counts by country.",
+          "url": "https://moltsets.com/our-data/global-coverage/middle-east-africa/"
+        },
+        {
+          "markets": [
+            "BM",
+            "CA",
+            "GL",
+            "PM"
+          ],
+          "note": "Published professional profile counts by country.",
+          "url": "https://moltsets.com/our-data/global-coverage/north-america/"
+        }
+      ]
+    },
+    "more-moneyhouse-neue-z-rcher-zeitung-ag": {
+      "name": "Moneyhouse (Neue Zürcher Zeitung AG)",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://address.moneyhouse.ch/privatadressen"
+        }
+      ]
+    },
+    "more-mugshots-org": {
+      "enforce_market": true,
+      "instructions": "Use the free removal form only if you found your listing on Mugshots.org. Include the link to your page. No payment is needed.",
+      "name": "Mugshots.org",
+      "sources": [
+        {
+          "markets": [
+            "US-AL",
+            "US-AZ",
+            "US-CA",
+            "US-FL",
+            "US-IL",
+            "US-NC",
+            "US-NY",
+            "US-PA",
+            "US-TX"
+          ],
+          "note": "State tags with positive post counts or visible local listings. Empty navigation links do not count.",
+          "url": "https://www.mugshots.org/"
+        }
+      ]
+    },
+    "more-mv-group-profilia": {
+      "name": "MV GROUP (Profilia)",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.mv-group.fr/expertises/megabases/"
+        }
+      ]
+    },
+    "more-myoffers-2019": {
+      "name": "MyOffers 2019 Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "note": "MyOffers UK consumer competitions.",
+          "url": "https://www.myoffers.co.uk/about-us/"
+        }
+      ]
+    },
+    "more-n-f-o-software-development-me-app": {
+      "enforce_market": true,
+      "instructions": "Use your own Israeli number and complete the verification on the official site. Never share a verification code with anyone.",
+      "name": "N.F.O Software Development Ltd. (me.app)",
+      "sources": [
+        {
+          "markets": [
+            "IL"
+          ],
+          "note": "Caller identification service reports coverage for Israeli calls.",
+          "url": "https://me.app/he/download/"
+        }
+      ]
+    },
+    "more-nkreeger-com": {
+      "name": "NKReeGer.com",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Nationwide criminal record search.",
+          "url": "https://nkreeger.com"
+        }
+      ]
+    },
+    "more-north-american-direct-marketing": {
+      "name": "North American Direct Marketing Inc.",
+      "sources": [
+        {
+          "markets": [
+            "CA"
+          ],
+          "url": "https://northamericandirectmarketing.com/services"
+        }
+      ]
+    },
+    "more-ohio-resident-database": {
+      "name": "Ohio Resident Database",
+      "sources": [
+        {
+          "markets": [
+            "US-OH"
+          ],
+          "url": "https://www.ohioresidentdatabase.com/"
+        }
+      ]
+    },
+    "more-omnis-data": {
+      "name": "Omnis Data Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://omnisdata.co.uk/data-usage/"
+        }
+      ]
+    },
+    "more-oneline-ag-win4win": {
+      "name": "ONELINE AG (Win4Win)",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://win4win.ch/kampagne-buchen/"
+        }
+      ]
+    },
+    "more-onpoint-data-strategy": {
+      "name": "OnPoint Data Strategy",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Nationwide household marketing data.",
+          "url": "https://onpointdatastrategy.com/"
+        }
+      ]
+    },
+    "more-openpeoplesearch": {
+      "name": "OpenPeopleSearch",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Consumer removal available in all states.",
+          "url": "https://openpeoplesearch.com/Consumer"
+        }
+      ]
+    },
+    "more-optimal-kommunikation": {
+      "name": "Optimal Kommunikation",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://www.optimalkommunikation.se/tjanster/adressregister-privatpersoner"
+        }
+      ]
+    },
+    "more-orthdirekt-listmanagement": {
+      "name": "orthdirekt Listmanagement GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.spenderadressen.de/adressen.html"
+        }
+      ]
+    },
+    "more-panadress-marketing-intelligence": {
+      "name": "panadress marketing intelligence GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.panadress.de/datenschutz/"
+        }
+      ]
+    },
+    "more-panorama-firm-wenet": {
+      "name": "Panorama Firm (WeNet)",
+      "sources": [
+        {
+          "markets": [
+            "PL"
+          ],
+          "url": "https://panoramadanych.pl/udostepnianie-bazy-danych/bazy-danych-panorama-firm/"
+        }
+      ]
+    },
+    "more-people-trace-uk": {
+      "name": "People Trace UK Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.peopletraceuk.com/Privacy_Policy.asp"
+        }
+      ]
+    },
+    "more-person-lookup": {
+      "name": "Person Lookup",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://personlookup.com.au/about"
+        }
+      ]
+    },
+    "more-phonelookup": {
+      "name": "PhoneLookup",
+      "sources": [
+        {
+          "markets": [
+            "US-NJ"
+          ],
+          "note": "Published state directory.",
+          "url": "https://www.phonelookup.com/NJ"
+        }
+      ]
+    },
+    "more-pmdsc": {
+      "name": "PMDSC Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://pmdsc.co.uk/PMDSCPrivacyPolicy.pdf"
+        }
+      ]
+    },
+    "more-portalen-gruppen-as-markedsdata": {
+      "name": "Portalen Gruppen AS (Markedsdata)",
+      "sources": [
+        {
+          "markets": [
+            "NO"
+          ],
+          "url": "https://markedsdata.no/personvern/"
+        }
+      ]
+    },
+    "more-prisma-media": {
+      "name": "Prisma Media",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.prismamedia.com/espace-confidentialite/"
+        }
+      ]
+    },
+    "more-propertyrec": {
+      "enforce_market": true,
+      "instructions": "Choose your own name and location, phone or property address. Suppress only the listing that matches you. The original public record remains.",
+      "name": "PropertyRec",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "The property records FAQ states that all states are included, with local gaps.",
+          "url": "https://www.propertyrec.com/"
+        }
+      ]
+    },
+    "more-propertyrecord": {
+      "name": "PropertyRecord",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "Records available in all states, with local gaps.",
+          "url": "https://www.propertyrecord.com/property"
+        }
+      ]
+    },
+    "more-propertyrecs": {
+      "enforce_market": true,
+      "instructions": "Check your own name and location, phone or address in the Property Recs portal. Select only your matching listing. Suppression leaves the underlying public record intact.",
+      "name": "PropertyRecs",
+      "sources": [
+        {
+          "markets": [
+            "US"
+          ],
+          "note": "US property reports marketed across the country, with nationwide coverage corroborated by DataMinimal. Local records vary.",
+          "url": "https://www.propertyrecs.com/about"
+        }
+      ]
+    },
+    "more-publiactivos-comunicaci-n-y-marketing-s-l": {
+      "name": "Publiactivos Comunicación y Marketing, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES",
+            "PT"
+          ],
+          "url": "https://publiactivos.com/bases"
+        }
+      ]
+    },
+    "more-publicrecords-info": {
+      "name": "PublicRecords.info",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "State-by-state search directory.",
+          "url": "https://www.publicrecords.info/"
+        }
+      ]
+    },
+    "more-publicrecords-us": {
+      "name": "PublicRecords.us",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "US directory with states and DC in its search selector.",
+          "url": "https://www.publicrecords.us"
+        }
+      ]
+    },
+    "more-ramper-desenvolvimento-de-software-ltda": {
+      "name": "Ramper Desenvolvimento de Software Ltda",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.ramper.com.br/dados"
+        }
+      ]
+    },
+    "more-rb-information-services": {
+      "name": "RB Information Services",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz"
+        }
+      ]
+    },
+    "more-recentlybooked-com": {
+      "name": "RecentlyBooked.com",
+      "sources": [
+        {
+          "markets": [
+            "US-AL",
+            "US-AR",
+            "US-AZ",
+            "US-CA",
+            "US-CO",
+            "US-CT",
+            "US-FL",
+            "US-GA",
+            "US-HI",
+            "US-IA",
+            "US-ID",
+            "US-IL",
+            "US-IN",
+            "US-KS",
+            "US-KY",
+            "US-MD",
+            "US-ME",
+            "US-MI",
+            "US-MN",
+            "US-MO",
+            "US-MS",
+            "US-MT",
+            "US-NC",
+            "US-ND",
+            "US-NE",
+            "US-NH",
+            "US-NJ",
+            "US-NM",
+            "US-NV",
+            "US-NY",
+            "US-OH",
+            "US-OK",
+            "US-OR",
+            "US-PA",
+            "US-SC",
+            "US-SD",
+            "US-TN",
+            "US-TX",
+            "US-UT",
+            "US-VA",
+            "US-VT",
+            "US-WA",
+            "US-WI",
+            "US-WV",
+            "US-WY"
+          ],
+          "note": "States with at least one covered county. County coverage is partial.",
+          "url": "https://recentlybooked.com"
+        }
+      ]
+    },
+    "more-recordowl": {
+      "name": "RecordOwl",
+      "sources": [
+        {
+          "markets": [
+            "SG"
+          ],
+          "url": "https://recordowl.com/privacy"
+        }
+      ]
+    },
+    "more-reveal-phone-owner": {
+      "name": "Reveal Phone Owner",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "State-by-state phone directory.",
+          "url": "https://www.revealphoneowner.com/lookup/"
+        }
+      ]
+    },
+    "more-reverse-australia": {
+      "name": "Reverse Australia",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://www.reverseaustralia.com/about.php"
+        }
+      ]
+    },
+    "more-reverse-canada": {
+      "name": "Reverse Canada",
+      "sources": [
+        {
+          "markets": [
+            "CA"
+          ],
+          "url": "https://www.reversecanada.com/about.php"
+        }
+      ]
+    },
+    "more-rexago-information": {
+      "name": "REXAGO Information GmbH",
+      "sources": [
+        {
+          "markets": [
+            "AT",
+            "CH",
+            "DE"
+          ],
+          "url": "https://www.rexago.com/de/firmenadressen-aus-deutschland-oesterreich-und-der-schweiz-kaufen/"
+        }
+      ]
+    },
+    "more-riesgo-online": {
+      "name": "Riesgo Online",
+      "sources": [
+        {
+          "markets": [
+            "AR"
+          ],
+          "url": "https://riesgoonline.com/soluciones/prospecting-marketing/"
+        }
+      ]
+    },
+    "more-sagacity-solutions-my-data-choices": {
+      "name": "Sagacity Solutions Limited (My Data Choices)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.mydatachoices.co.uk/Privacy"
+        }
+      ]
+    },
+    "more-saz-services-ag": {
+      "name": "SAZ Services AG",
+      "sources": [
+        {
+          "markets": [
+            "AT",
+            "CH",
+            "DE",
+            "ES",
+            "FR",
+            "IT",
+            "LU",
+            "NL",
+            "PL"
+          ],
+          "url": "https://www.saz.com/de/direct-marketing-services/address-services"
+        }
+      ]
+    },
+    "more-scott-s-directories-macrae-s": {
+      "name": "Scott's Directories (MacRAE'S)",
+      "sources": [
+        {
+          "markets": [
+            "CA"
+          ],
+          "url": "https://www.scottsdirectories.com/"
+        }
+      ]
+    },
+    "more-seawave-media": {
+      "name": "Seawave Media Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://seawavemedia.com/services/data/uk-consumer-data/"
+        }
+      ]
+    },
+    "more-selekt-markedsdata-as": {
+      "name": "Selekt Markedsdata AS",
+      "sources": [
+        {
+          "markets": [
+            "NO"
+          ],
+          "url": "https://selekt.no/personvern/"
+        }
+      ]
+    },
+    "more-serasa": {
+      "name": "Serasa",
+      "sources": [
+        {
+          "markets": [
+            "BR"
+          ],
+          "url": "https://www.serasa.com.br/app/politica-de-privacidade/"
+        }
+      ]
+    },
+    "more-sfera-media-group-sfera-editores-espa-a-s-l-u": {
+      "name": "Sfera Media Group (Sfera Editores España, S.L.U.)",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://sfera.es/medios-de-communicacion/base-de-datos/"
+        }
+      ]
+    },
+    "more-simunix-ukphonebook-com": {
+      "name": "Simunix Limited (ukphonebook.com)",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.ukphonebook.com/help/our-data-sources"
+        }
+      ]
+    },
+    "more-smrtr": {
+      "name": "smrtr",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://smrtr.com.au/privacy-policy/"
+        }
+      ]
+    },
+    "more-smspubli-commify-iberia-s-l": {
+      "name": "SMSpubli (Commify Iberia S.L.)",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://www.smspubli.com/base-de-datos-sms/"
+        }
+      ]
+    },
+    "more-soluciones-nodo-norte-s-l": {
+      "name": "Soluciones Nodo Norte, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://comprarbasesdedatos.com/aspectos-legales/"
+        }
+      ]
+    },
+    "more-sprouts-ai": {
+      "enforce_market": true,
+      "name": "Sprouts.ai",
+      "sources": [
+        {
+          "markets": [
+            "ID",
+            "MY",
+            "SG"
+          ],
+          "note": "Contact data acquired in these three named markets for the CloudSEK campaign.",
+          "url": "https://sprouts.ai/customer-story/cloudsek"
+        }
+      ]
+    },
+    "more-ss-base-albaly-group": {
+      "name": "SS Base (Albaly Group Co., Ltd.)",
+      "sources": [
+        {
+          "markets": [
+            "TH"
+          ],
+          "url": "https://ss-base.albaly.jp/pricing"
+        }
+      ]
+    },
+    "more-sterreichische-post-ag": {
+      "name": "Österreichische Post AG",
+      "sources": [
+        {
+          "markets": [
+            "AT"
+          ],
+          "url": "https://www.post.at/i/c/datenschutz-marketing"
+        }
+      ]
+    },
+    "more-supereroi-ab-adressfakta-mailadresser-se": {
+      "name": "SUPEReROI AB (AdressFakta, Mailadresser.se)",
+      "sources": [
+        {
+          "markets": [
+            "SE"
+          ],
+          "url": "https://adressfakta.se/integritetspolicy/"
+        }
+      ]
+    },
+    "more-swisscom-directories-ag-localsearch": {
+      "name": "Swisscom Directories AG (localsearch)",
+      "sources": [
+        {
+          "markets": [
+            "CH"
+          ],
+          "url": "https://www.localsearch.ch/de/datenschutz"
+        }
+      ]
+    },
+    "more-tagadamedia": {
+      "name": "TAGADAMEDIA",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.tagadamedia.com/fr/"
+        }
+      ]
+    },
+    "more-techsalerator": {
+      "name": "Techsalerator",
+      "sources": [
+        {
+          "markets": [
+            "NP"
+          ],
+          "url": "https://techsalerator.com/data/people-and-consumer-contact-data-in-nepal"
+        },
+        {
+          "markets": [
+            "BT"
+          ],
+          "url": "https://techsalerator.com/data/people-and-consumer-contact-data-in-bhutan"
+        },
+        {
+          "markets": [
+            "TH"
+          ],
+          "url": "https://techsalerator.com/data/people-and-consumer-contact-data-in-thailand"
+        },
+        {
+          "markets": [
+            "VN"
+          ],
+          "url": "https://techsalerator.com/data/people-and-consumer-contact-data-in-vietnam"
+        }
+      ]
+    },
+    "more-teikoku-databank-tdb": {
+      "name": "Teikoku Databank (TDB)",
+      "sources": [
+        {
+          "markets": [
+            "JP"
+          ],
+          "url": "https://www.tdb.co.jp/privacy/"
+        }
+      ]
+    },
+    "more-thryv-australia-pty-thryv-data-formerly-sensis-data-solutions": {
+      "name": "Thryv Australia Pty Ltd (Thryv Data, formerly Sensis Data Solutions)",
+      "sources": [
+        {
+          "markets": [
+            "AU"
+          ],
+          "url": "https://corporate.thryv.com.au/pdfs/Privacy-Policy-Feb-2022.pdf"
+        }
+      ]
+    },
+    "more-todosbiz": {
+      "name": "TodosBiz",
+      "sources": [
+        {
+          "markets": [
+            "BB",
+            "BS",
+            "BZ",
+            "CR",
+            "DO",
+            "GT",
+            "GY",
+            "HN",
+            "JM",
+            "NI",
+            "PA",
+            "SR",
+            "SV",
+            "TT"
+          ],
+          "url": "https://www.todosbiz.com/en/"
+        }
+      ]
+    },
+    "more-tr-sor-du-patrimoine": {
+      "name": "Trésor du Patrimoine",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.tresordupatrimoine.fr/content/82-reglement-general-sur-la-protection-des-donnees"
+        }
+      ]
+    },
+    "more-trade-desk": {
+      "enforce_market": true,
+      "instructions": "Use The Trade Desk’s email-based privacy form. For phone-based requests use the separate link it provides. Complete any verification on the provider’s page.",
+      "name": "The Trade Desk",
+      "sources": [
+        {
+          "markets": [
+            "AU",
+            "CA",
+            "DE",
+            "DK",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "ID",
+            "IN",
+            "IT",
+            "JP",
+            "NO",
+            "SE",
+            "SG",
+            "VN"
+          ],
+          "note": "Published country-specific advertising inventory. A US inventory total cannot establish coverage in every state.",
+          "url": "https://assets.thetradedesk.com/assets/documents/sellers-and-publishers-500-plus-global-lists.pdf#page=2"
+        },
+        {
+          "markets": [
+            "PH"
+          ],
+          "note": "ViewSonic campaign targeting audiences in the Philippines.",
+          "url": "https://www.thetradedesk.com/case-studies/viewsonic-successfully-reaches-gamers-globally-with-holistic-connected-tv-and-over-the-top-campaigns"
+        },
+        {
+          "markets": [
+            "US-CA"
+          ],
+          "note": "California consumer requests processed by the platform in 2025.",
+          "url": "https://www.thetradedesk.com/legal/california-privacy-disclosures"
+        }
+      ]
+    },
+    "more-truecaller-india": {
+      "name": "Truecaller India",
+      "sources": [
+        {
+          "markets": [
+            "IN"
+          ],
+          "url": "https://www.truecaller.com/privacy-policy"
+        }
+      ]
+    },
+    "more-truthviewer": {
+      "enforce_market": true,
+      "instructions": "Choose Remove My Information for a listing and confirm the email. Your Privacy Choices only stops sales or sharing. Enter any required personal details directly on the site.",
+      "name": "TruthViewer",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "Remove My Information offers all 50 states and DC.",
+          "url": "https://www.truthviewer.com/api/helper/optOutLight/search"
+        }
+      ]
+    },
+    "more-tsmedia-telefonski-imenik-slovenije-tis": {
+      "name": "TSmedia (Telefonski imenik Slovenije, TIS)",
+      "sources": [
+        {
+          "markets": [
+            "SI"
+          ],
+          "url": "https://itis.siol.net/Tis-na-DVDju_FAQ.aspx"
+        }
+      ]
+    },
+    "more-tt-online-marketing": {
+      "name": "TT Online Marketing GmbH",
+      "sources": [
+        {
+          "markets": [
+            "AT",
+            "CH",
+            "DE"
+          ],
+          "url": "https://trusted-traffic.de/ueber-uns/"
+        }
+      ]
+    },
+    "more-twentyci-data": {
+      "name": "TwentyCi Data Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://www.twentyci.co.uk/data-privacy-policy/"
+        }
+      ]
+    },
+    "more-unleadmited-s-r-l": {
+      "name": "Unleadmited S.r.l.",
+      "sources": [
+        {
+          "markets": [
+            "IT"
+          ],
+          "url": "https://www.vinciadesso.com/privacy"
+        }
+      ]
+    },
+    "more-vainu-io-software-oy": {
+      "name": "Vainu.io Software Oy",
+      "sources": [
+        {
+          "markets": [
+            "DK",
+            "FI",
+            "NO",
+            "SE"
+          ],
+          "note": "Decision-maker contacts in four Nordic markets.",
+          "url": "https://www.vainu.com/blog/product-updates/nordic-contact-data/"
+        }
+      ]
+    },
+    "more-veriform": {
+      "name": "Veriform Ltd",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://veriform.co.uk/privacy-policy.php"
+        }
+      ]
+    },
+    "more-vitalox-informationssysteme": {
+      "name": "vitalox Informationssysteme GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "url": "https://www.vitalox.de/datenschutz/"
+        }
+      ]
+    },
+    "more-vsg-direktwerbung": {
+      "name": "VSG Direktwerbung GmbH",
+      "sources": [
+        {
+          "markets": [
+            "AT"
+          ],
+          "url": "https://www.vsgdirekt.at/adressen-und-datenschutz"
+        }
+      ]
+    },
+    "more-wave": {
+      "name": "The Wave",
+      "sources": [
+        {
+          "markets": [
+            "BE"
+          ],
+          "url": "https://www.thewave.digital/nl/data/location-fichiers"
+        }
+      ]
+    },
+    "more-we-breathe-media": {
+      "name": "We Breathe Media Limited",
+      "sources": [
+        {
+          "markets": [
+            "GB"
+          ],
+          "url": "https://webreathemedia.com/privacy-policy"
+        }
+      ]
+    },
+    "more-webrivage-bonjour-data": {
+      "name": "WebRivage (Bonjour Data)",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://bonjourdata.io/base-de-donnees-qualifiees-et-volumineuse/"
+        }
+      ]
+    },
+    "more-weendeal": {
+      "name": "Weendeal",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.weendeal.com/fr/privacy-policy.html"
+        }
+      ]
+    },
+    "more-wellpack": {
+      "name": "Wellpack",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://wellpack.fr/politique-de-confidentialite/"
+        }
+      ]
+    },
+    "more-yasni": {
+      "enforce_market": true,
+      "name": "yasni GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE"
+          ],
+          "note": "Active German people directory. Separate Austrian and Swiss directories have closed.",
+          "url": "https://www.yasni.de/"
+        }
+      ]
+    },
+    "more-z99m-digital-consulting-s-l": {
+      "name": "Z99M Digital Consulting, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "ES"
+          ],
+          "url": "https://z99m.com/bases-de-datos-de-particulares/"
+        }
+      ]
+    },
+    "more-zecible-note-bleue-sas": {
+      "name": "Zecible (NOTE BLEUE SAS)",
+      "sources": [
+        {
+          "markets": [
+            "FR"
+          ],
+          "url": "https://www.zecible.fr/nos-prestations/fichiers-de-particuliers-location-vente-enrichissement-email-mobile-fixe-postal/"
+        }
+      ]
+    },
+    "more-zeotap-data": {
+      "enforce_market": true,
+      "name": "Zeotap Data GmbH",
+      "sources": [
+        {
+          "markets": [
+            "DE",
+            "ES",
+            "FR",
+            "GB",
+            "IT"
+          ],
+          "note": "Audience markets for Zeotap Data GmbH. Its current policy routes privacy requests to Roqad. Email matching can miss device IDs.",
+          "url": "https://zeotapdata.net/"
+        }
+      ]
+    },
+    "more-zinkdirect-s-l": {
+      "name": "Zinkdirect, S.L.",
+      "sources": [
+        {
+          "markets": [
+            "AR",
+            "CL",
+            "ES",
+            "MX"
+          ],
+          "url": "https://zinkdirect.com/bases-datos-particulares/"
+        }
+      ]
+    },
+    "more-zlookup": {
+      "enforce_market": true,
+      "instructions": "Enter the full US phone number you control directly on ZLOOKUP. Submit only if you want that number removed.",
+      "name": "ZLOOKUP",
+      "sources": [
+        {
+          "markets": [
+            "US",
+            "US-DC"
+          ],
+          "note": "The published US telephone directory enumerates all 50 states and DC.",
+          "url": "https://www.zlookup.com/phone-directory"
+        }
+      ]
+    }
+  },
+  "reviewed": "2026-12-22",
+  "withheld": {
+    "more-arre-st": "Read 2026-12-29. The operator's terms say it does not remove, delete or edit arrest records, and sending its support form releases it from all claims about them. No page says which states it covers.",
+    "more-classmates-com": "The policy describes US users and state privacy rights. A current general removal destination could not be independently confirmed for those markets.",
+    "more-clodura-ai": "Previously indexed contact directories now return 404. A global contact count does not identify current markets.",
+    "more-fastbase": "Country counts were indexed, but the directories now redirect to a different product and the cited contact policy failed to load.",
+    "more-national-cellular-directory": "The service notes gaps by state. The listed opt-out page failed a certificate check during review.",
+    "more-propertyiq": "The removal form works, but the service advertises millions of US properties without specifying coverage by state or all 50 states.",
+    "more-wyty": "The removal page returned a certificate error. State coverage also remains unconfirmed.",
+    "more-zeotap": "The old CDP contact stays separate. Use the verified Zeotap Data GmbH route only for its five audience markets."
+  }
+}

@@ -1,0 +1,26 @@
+# Secrets and local settings
+.env
+.env.*
+*.env
+!.env.example
+!server/.env.example
+secrets/
+credentials/
+
+# App state (profile, letters, audit log)
+*.db
+*.sqlite
+*.sqlite3
+databrokers-notify.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

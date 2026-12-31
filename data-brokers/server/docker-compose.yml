@@ -1,0 +1,21 @@
+services:
+  databrokers:
+    build: .
+    image: databrokers:local
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:${DASH_PORT:-8931}:8931"   # dashboard: the only port that goes on the tunnel
+      - "127.0.0.1:${AGENT_PORT:-8932}:8932"   # agent API: never put this on a tunnel
+    volumes:
+      - data:/data
+    user: "10001:10001"
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8931/healthz',timeout=5)"]
+      interval: 60s
+volumes:
+  data:

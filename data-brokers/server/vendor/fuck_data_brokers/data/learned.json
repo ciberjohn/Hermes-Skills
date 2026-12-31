@@ -1,0 +1,21 @@
+[
+ ["received", "please allow sufficient time for our team to verify"],
+ ["received", "your request will still be reviewed"],
+ ["use_form", "must fill out the following form"],
+ ["use_form", "you should submit your request using our webforms"],
+ ["use_form", "please use our online privacy request form"],
+ ["received", "does not constitute confirmation"],
+ ["use_form", "please use this link and submit the form"],
+ ["received", "replies to this automated message are not reviewed"],
+ ["use_form", "this mailbox is not a designated channel"],
+ ["refused", "does not collect personal information outside of the united states"],
+ ["received", "does not confirm that processing has been completed"],
+ ["use_form", "we do not accept email as a submission method"],
+ ["received", "we have your message and are handling it"],
+ ["use_form", "please resubmit using the form linked in"],
+ ["no_record", "has none of the personal data provided"],
+ ["received", "we will promptly fulfill your request using the information you provided"],
+ ["done", "hashed and deleted from our services"],
+ ["use_form", "follow the appropriate link below to complete"],
+ ["use_form", "asking you to use our designated methods"]
+]
