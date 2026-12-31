@@ -22,7 +22,7 @@ no error anywhere. Buy it in the console, tick Voice. See
 `references/twilio-gotchas.md` before you debug anything.
 
 **3. Somewhere safe to keep the credentials.** Strongly advised: a secrets manager
-(Infisical, HashiCorp Vault, 1Password, Bitwarden, SOPS, `pass`). Minimum acceptable:
+(Proton Pass, HashiCorp Vault, 1Password, Bitwarden, SOPS, `pass`). Minimum acceptable:
 a `0600` file on the host. Do not put the auth token in a committed config file and
 do not paste it into a chat window. The gateway talks to any of these through a
 command hook, so you are not locked into a vendor.

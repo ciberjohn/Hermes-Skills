@@ -17,7 +17,7 @@ load_config() {
     key="${key//[[:space:]]/}"
     val="${val%\"}"; val="${val#\"}"; val="${val%\'}"; val="${val#\'}"
     case "$key" in
-      PUREGYM_*|SECRET_BACKEND|INFISICAL_*) [ -z "${!key:-}" ] && export "$key=$val" ;;
+      PUREGYM_*|SECRET_BACKEND) [ -z "${!key:-}" ] && export "$key=$val" ;;
     esac
   done < "$file"
 }

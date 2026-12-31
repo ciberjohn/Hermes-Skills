@@ -23,7 +23,7 @@ at $PUREGYM_CONFIG (default ~/.config/puregym/config.env, mode 0600):
   PUREGYM_PIN                the PIN itself — prefer a secret backend instead
   PUREGYM_PIN_FILE           file containing only the PIN
   PUREGYM_SECRET_CMD         command whose stdout is the PIN (any vault CLI)
-  SECRET_BACKEND=infisical   use the built-in Infisical reader instead
+  SECRET_BACKEND=protonpass  use the built-in Proton Pass reader (pass-secret)
   PUREGYM_DATA_DIR           where the sqlite + token live
                              (default ~/.local/share/puregym)
   PUREGYM_GYM_ID             pin a gym id; otherwise the home gym is detected
@@ -160,80 +160,42 @@ def _read_plain(path: str) -> str:
     return text
 
 
-def _read_infisical_token(path: str) -> str:
-    """Read a token from a file that may be bare, or hold KEY=VALUE lines."""
-    _warn_if_exposed(path)
-    with open(os.path.expanduser(path)) as fh:
-        text = fh.read().strip()
-    if "=" in text:
-        values: dict[str, str] = {}
-        for line in text.splitlines():
-            line = line.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            key, value = line.split("=", 1)
-            values[key.strip()] = value.strip()
-        for name in ("INFISICAL_TOKEN", "TOKEN", "token"):
-            if values.get(name):
-                return values[name]
-        if values:
-            return next(iter(values.values()))
-    return text.splitlines()[0].strip() if text else ""
+def _protonpass_pin() -> str:
+    """Read the PIN from Proton Pass (vault "Hermes") via the pass-secret helper.
 
-
-def _infisical_pin() -> str:
-    """Read the PIN from a self-hosted Infisical over its REST API.
-
-    Requires INFISICAL_URL, INFISICAL_PROJECT_ID and a token in
-    INFISICAL_TOKEN or the file named by INFISICAL_TOKEN_FILE.
+    The fleet store is Proton Pass. `pass-secret get <path> <KEY>` prints the
+    value from the vault; the account PAT lives in
+    ~/.hermes/secrets/proton-pass.env (mode 600) and the helper handles the
+    session. Override the lookup with PUREGYM_PASS_PATH (default "/") and
+    PUREGYM_PASS_KEY (default "PurGym"), or the helper itself with
+    PUREGYM_PASS_CLI.
     """
-    base = (os.environ.get("INFISICAL_URL") or "").rstrip("/")
-    project = os.environ.get("INFISICAL_PROJECT_ID") or os.environ.get(
-        "INFISICAL_PROJECT", ""
-    )
-    env = os.environ.get("INFISICAL_ENV", "prod")
-    key = os.environ.get("INFISICAL_SECRET_KEY", "PureGym")
-    secret_path = os.environ.get("INFISICAL_SECRET_PATH", "/")
-    token = os.environ.get("INFISICAL_TOKEN", "")
-    if not token:
-        token_file = os.environ.get(
-            "INFISICAL_TOKEN_FILE", os.path.expanduser("~/.infisical-auth")
-        )
-        token = _read_infisical_token(token_file)
-    missing = [n for n, v in (("INFISICAL_URL", base), ("INFISICAL_PROJECT_ID", project),
-                              ("INFISICAL_TOKEN", token)) if not v]
-    if missing:
-        raise RuntimeError("Infisical backend needs " + ", ".join(missing))
-    if not token.isascii() or any(c.isspace() for c in token):
-        raise RuntimeError("Infisical token contains whitespace or non-ASCII characters")
+    path = os.environ.get("PUREGYM_PASS_PATH", "/")
+    key = os.environ.get("PUREGYM_PASS_KEY", "PurGym")
+    helper = os.environ.get("PUREGYM_PASS_CLI", "pass-secret")
     try:
-        r = SESSION.get(
-            f"{base}/api/v3/secrets/raw",
-            params={"workspaceId": project, "environment": env, "secretPath": secret_path},
-            headers={"Authorization": f"Bearer {token}"},
-            timeout=25,
-        )
-    except requests.RequestException as exc:
-        # never surface the request URL: it carries the workspace id
-        raise RuntimeError(f"Infisical request failed ({type(exc).__name__})") from None
-    if r.status_code != 200:
-        raise RuntimeError(f"Infisical returned HTTP {r.status_code}")
-    try:
-        secrets = r.json().get("secrets", [])
-    except ValueError:
-        raise RuntimeError("Infisical returned a non-JSON body") from None
-    for secret in secrets:
-        if secret.get("secretKey") == key:
-            return str(secret["secretValue"]).strip()
-    raise RuntimeError(f"secret {key} not found in Infisical env {env}")
+        proc = subprocess.run([helper, "get", path, key],
+                              capture_output=True, text=True, timeout=60)
+    except FileNotFoundError:
+        raise RuntimeError(
+            "pass-secret helper not found on PATH; install ~/.local/bin/pass-secret "
+            "or set PUREGYM_SECRET_CMD"
+        ) from None
+    if proc.returncode != 0:
+        # never surface stderr: the helper may echo context about the item
+        raise RuntimeError(f"Proton Pass read failed (rc={proc.returncode})")
+    pin = proc.stdout.strip()
+    if not pin:
+        raise RuntimeError(f"Proton Pass returned an empty value for {path}#{key}")
+    return pin
 
 
 def secret_backend() -> str:
     """Describe the backend member_pin() will use, in the same order."""
     if os.environ.get("PUREGYM_SECRET_CMD"):
         return "command PUREGYM_SECRET_CMD"
-    if (os.environ.get("SECRET_BACKEND") or "").lower() == "infisical":
-        return "Infisical REST"
+    if (os.environ.get("SECRET_BACKEND") or "").lower() in ("protonpass", "proton-pass", "proton pass"):
+        return "Proton Pass (pass-secret)"
     if os.environ.get("PUREGYM_PIN_FILE"):
         return f"file {os.environ['PUREGYM_PIN_FILE']}"
     if os.environ.get("PUREGYM_PIN"):
@@ -257,8 +219,8 @@ def member_pin() -> str:
         if lines and lines[0].strip():
             return lines[0].strip()
         raise RuntimeError("secret command produced no output")
-    if (os.environ.get("SECRET_BACKEND") or "").lower() == "infisical":
-        return _infisical_pin()
+    if (os.environ.get("SECRET_BACKEND") or "").lower() in ("protonpass", "proton-pass", "proton pass"):
+        return _protonpass_pin()
     pin_file = os.environ.get("PUREGYM_PIN_FILE")
     if pin_file:
         pin = _read_plain(pin_file).strip()
@@ -270,7 +232,7 @@ def member_pin() -> str:
         return pin
     raise RuntimeError(
         "no credential backend configured — set PUREGYM_SECRET_CMD (any vault CLI), "
-        "SECRET_BACKEND=infisical, PUREGYM_PIN_FILE or PUREGYM_PIN; "
+        "SECRET_BACKEND=protonpass, PUREGYM_PIN_FILE or PUREGYM_PIN; "
         "see references/credentials.md"
     )
 

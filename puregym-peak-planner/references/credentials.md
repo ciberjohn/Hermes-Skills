@@ -11,7 +11,7 @@ four shapes, in this order of preference:
 | Shape | Variable | Good for |
 |---|---|---|
 | A command that prints the PIN | `PUREGYM_SECRET_CMD` | Any vault with a CLI |
-| Infisical's REST API | `SECRET_BACKEND=infisical` | Self-hosted Infisical |
+| The Proton Pass vault | `SECRET_BACKEND=protonpass` | The fleet's Proton Pass vault (`Hermes`) |
 | A `0600` file | `PUREGYM_PIN_FILE` | A locked-down host, or CI |
 | An environment variable | `PUREGYM_PIN` | A one-off run in a shell you control |
 
@@ -76,34 +76,27 @@ keyring for the desktop agents. If your vault locks overnight, the 05:00 sample
 will fail; either unlock it before that window, or give the agent a credential
 scoped to reading this one secret.
 
-## Built-in Infisical reader
+## Built-in Proton Pass reader
 
-`SECRET_BACKEND=infisical` reads the PIN over Infisical's REST API:
+`SECRET_BACKEND=protonpass` reads the PIN from Proton Pass through the
+`pass-secret` helper (vault `Hermes`, account PAT in
+`~/.hermes/secrets/proton-pass.env`, mode 600):
 
 ```bash
 PUREGYM_EMAIL=you@example.com
-SECRET_BACKEND=infisical
-INFISICAL_URL=https://vault.example.com
-INFISICAL_PROJECT_ID=<project uuid>
-INFISICAL_ENV=prod
-INFISICAL_SECRET_KEY=PureGym
-INFISICAL_SECRET_PATH=/
-INFISICAL_TOKEN_FILE=~/.infisical-auth
+SECRET_BACKEND=protonpass
+PUREGYM_PASS_PATH=/            # vault folder (the old secret path)
+PUREGYM_PASS_KEY=PurGym        # item title inside that folder
+PUREGYM_PASS_CLI=pass-secret   # helper on PATH, or an absolute path
 ```
 
-`INFISICAL_TOKEN_FILE` may hold either a bare token or `KEY=VALUE` lines that
-include `INFISICAL_TOKEN` (the format `infisical` itself writes). `INFISICAL_TOKEN`
-in the environment wins over the file. The token needs read access to that
-project and environment only.
+The helper runs `pass-secret get <path> <KEY>` and prints only the value; its
+stderr is never surfaced, because a vault CLI may echo the item on error. The
+value never reaches the command line, a file or the logs.
 
-If your Infisical is reachable only on a private network, reach it over that
-network — Tailscale Serve, WireGuard, an SSH tunnel — rather than exposing the
-instance publicly. A tunnel opened by hand is fine:
-
-```bash
-ssh -fN -L 18080:127.0.0.1:8080 you@vault-host
-INFISICAL_URL=http://127.0.0.1:18080
-```
+If the vault is reachable only on a private network, reach it over that network
+— Tailscale Serve, WireGuard, an SSH tunnel — rather than exposing anything
+publicly.
 
 ## Plain file, or plain environment
 

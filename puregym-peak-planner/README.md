@@ -23,7 +23,7 @@ and the dashboard are ordinary Python and run standalone.
 - **A dashboard** (`dashboard/app.py`, stdlib only) with a 7×19 heatmap on
   desktop and day chips plus hour bars on a phone, meant to be published on a
   private network only.
-- **A credential layer** that reads your PIN from Infisical, HashiCorp Vault,
+- **A credential layer** that reads your PIN from Proton Pass, HashiCorp Vault,
   1Password, Bitwarden, SOPS, `pass`, a `0600` file or the environment — your
   choice, never in the repo.
 
@@ -68,10 +68,11 @@ the contents of references/ into references/, scripts/ into scripts/ and
 dashboard/ into dashboard/, creating those directories if they don't exist,
 and chmod +x the .sh files. Then ask me these questions one at a time:
 1. What is your PureGym member email? `PUREGYM_EMAIL`
-2. How should the PIN be stored — a vault command, Infisical, or a 0600 file?
+2. How should the PIN be stored — a vault command, Proton Pass, or a 0600 file?
    If a vault command, ask for the command that prints it: `PUREGYM_SECRET_CMD`.
-   If Infisical, ask for `INFISICAL_URL`, `INFISICAL_PROJECT_ID`, `INFISICAL_ENV`,
-   `INFISICAL_SECRET_KEY` and a token file, then set `SECRET_BACKEND=infisical`.
+   If Proton Pass, ask for the vault folder and item title (`PUREGYM_PASS_PATH`,
+   `PUREGYM_PASS_KEY`) and that `pass-secret` is installed, then set
+   `SECRET_BACKEND=protonpass`.
    If a file, ask for its path: `PUREGYM_PIN_FILE`.
 3. Where should the attendance database live? `PUREGYM_DATA_DIR` (default ~/.local/share/puregym)
 When I answer each, write ~/.config/puregym/config.env (or config.env in the
@@ -96,7 +97,7 @@ already ignored by git.
 |---|---|---|---|
 | `PUREGYM_EMAIL` | Yes | Member email used for the token exchange | `you@example.com` |
 | `PUREGYM_SECRET_CMD` | One credential source | Command whose stdout is the PIN | `vault kv get -field=pin secret/puregym` |
-| `SECRET_BACKEND` | One credential source | `infisical` enables the built-in reader | `infisical` |
+| `SECRET_BACKEND` | One credential source | `protonpass` enables the built-in reader | `protonpass` |
 | `PUREGYM_PIN` | One credential source | The PIN directly | `12345678` |
 | `PUREGYM_PIN_FILE` | One credential source | File containing only the PIN | `~/.config/puregym/pin` |
 | `PUREGYM_DATA_DIR` | No | Database, token cache and sampler log | `~/.local/share/puregym` |
@@ -109,9 +110,8 @@ already ignored by git.
 | `PUREGYM_DASH_URL` | No | Published dashboard URL, shown under the brief | `https://dash.example.ts.net:8443/` |
 | `GYM_NAME`, `GYM_ID`, `GYM_TZ` | No | Dashboard header, id and timezone | `PureGym`, `1234`, `Europe/London` |
 
-Infisical-specific: `INFISICAL_URL`, `INFISICAL_PROJECT_ID`, `INFISICAL_ENV`,
-`INFISICAL_SECRET_KEY`, `INFISICAL_SECRET_PATH`, `INFISICAL_TOKEN` or
-`INFISICAL_TOKEN_FILE`.
+Proton Pass-specific: `PUREGYM_PASS_PATH`, `PUREGYM_PASS_KEY` and
+`PUREGYM_PASS_CLI` (the `pass-secret` helper).
 
 ## Usage
 

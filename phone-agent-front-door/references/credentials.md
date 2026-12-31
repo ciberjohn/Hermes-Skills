@@ -13,7 +13,7 @@ so a stray exported variable cannot shadow the vault.
 export PHONE_AGENT_TWILIO_AUTH_TOKEN_CMD='vault kv get -field=auth_token secret/twilio'
 ```
 
-Works with anything that can print a secret to stdout: HashiCorp Vault, Infisical,
+Works with anything that can print a secret to stdout: HashiCorp Vault, Proton Pass,
 1Password (`op read`), Bitwarden (`bw get`), SOPS (`sops -d`), `pass`, or a cloud
 secret manager's CLI. No vendor SDK, no vendor-specific code path.
 

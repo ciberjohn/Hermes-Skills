@@ -4,7 +4,7 @@ description: "PureGym quiet hours from live attendance sampling."
 license: MIT
 metadata:
   version: "1.0.0"
-  tags: [puregym, gym, attendance, fitness, scheduling, infisical, vault]
+  tags: [puregym, gym, attendance, fitness, scheduling, proton-pass, vault]
   platforms: [linux, darwin]
   related_skills: [gymcoach]
 ---
@@ -42,7 +42,7 @@ skill self-contained per profile.
 |---|---|---|---|
 | `PUREGYM_EMAIL` | Yes | Member email, used as the token-exchange username | `you@example.com` |
 | `PUREGYM_SECRET_CMD` | Credential source | Shell command whose stdout is the member PIN — the universal vault hook | `vault kv get -field=pin secret/puregym` |
-| `SECRET_BACKEND` | Credential source | Set to `infisical` to use the built-in Infisical reader | `infisical` |
+| `SECRET_BACKEND` | Credential source | Set to `protonpass` to use the built-in Proton Pass reader (`pass-secret`) | `protonpass` |
 | `PUREGYM_PIN_FILE` | Credential source | Path to a `0600` file containing only the PIN | `~/.config/puregym/pin` |
 | `PUREGYM_PIN` | Credential source | The PIN directly. Fine for one run, worst for a scheduler | `12345678` |
 | `PUREGYM_DATA_DIR` | No | Where the database, token cache and sampler log live | `~/.local/share/puregym` |
@@ -56,7 +56,7 @@ skill self-contained per profile.
 | `GYM_NAME`, `GYM_ID`, `GYM_TZ` | No | Dashboard header, id and timezone (dashboard only) | `PureGym`, `1234`, `Europe/London` |
 
 Only `PUREGYM_EMAIL` plus one credential source is mandatory. See
-`references/credentials.md` for concrete commands for Infisical, HashiCorp
+`references/credentials.md` for concrete commands for Proton Pass, HashiCorp
 Vault, 1Password, Bitwarden, SOPS, `pass` and plain files.
 
 ## Credentials — never paste the PIN
@@ -70,7 +70,7 @@ Any of these are acceptable ways to hand the PIN to the agent, and they are
 tried most-secure-first. Code and docs agree on this order:
 
 1. `PUREGYM_SECRET_CMD` — any vault CLI (Infisical, Vault, 1Password, SOPS...).
-2. `SECRET_BACKEND=infisical` — the built-in REST reader.
+2. `SECRET_BACKEND=protonpass` — the built-in Proton Pass reader (`pass-secret get <path> <KEY>`).
 3. `PUREGYM_PIN_FILE` — a `0600` file outside the repository.
 4. `PUREGYM_PIN` — an environment variable, last resort.
 
@@ -136,12 +136,12 @@ timezone-aware scheduler: "18:00 peak" means local wall clock, not UTC.
    in `$PUREGYM_DATA_DIR/puregym_token.json`; a 401 forces one re-auth.
 3. Call the v2 member API with an `Authorization: Bearer <token>` header.
 
-For the built-in Infisical reader, the extra variables are `INFISICAL_URL`,
-`INFISICAL_PROJECT_ID` (or `INFISICAL_PROJECT`), `INFISICAL_ENV` (default
-`prod`), `INFISICAL_SECRET_KEY` (default `PureGym`), `INFISICAL_SECRET_PATH`
-(default `/`) and `INFISICAL_TOKEN` or `INFISICAL_TOKEN_FILE`. A self-hosted
-instance that is only reachable on a private network must be reached over that
-network — do not expose it to the internet just to satisfy a sampler.
+For the built-in Proton Pass reader the extra variables are `PUREGYM_PASS_PATH`
+(default `/`, the vault folder), `PUREGYM_PASS_KEY` (default `PureGym`, the item
+title), `PUREGYM_PASS_CLI` (default `pass-secret`, the helper on PATH) and
+`SECRET_BACKEND=protonpass`. The helper reads the vault `Hermes` with the account
+PAT in `~/.hermes/secrets/proton-pass.env` (mode 600); the value never reaches the
+command line or the logs.
 
 ## Endpoints that work (v2 only)
 
@@ -244,5 +244,5 @@ view, not a second sampler.
 ## References
 
 - `references/credentials.md` — concrete commands for reading the PIN from
-  Infisical, HashiCorp Vault, 1Password, Bitwarden, SOPS, `pass`, systemd
+  Proton Pass, HashiCorp Vault, 1Password, Bitwarden, SOPS, `pass`, systemd
   credentials, and a plain `0600` file, plus the trade-offs of each.
