@@ -526,3 +526,12 @@ def test_consent_tick_covers_its_own_batch_only(world):
     a, b = propose_for(world, p, i).json()["ids"][0], propose_for(world, p, other).json()["ids"][0]
     form(world, [a, b], data={"consent": item(store, a)["batch"]})
     assert item(store, a)["status"] == "approved" and item(store, b)["status"] == "proposed"
+
+
+def test_addresses_are_not_rewritten_by_the_cdn(world):
+    """Cloudflare's email obfuscation would hide addresses, and the CSP blocks its decode script."""
+    for path in ("/", "/identities", "/people", "/history", "/audit"):
+        r = world[2].get(path, headers={"cf-access-jwt-assertion": token()})
+        assert r.headers["cache-control"] == "no-store, no-transform", path
+        assert r.text.index("<!--email_off-->") < r.text.index("<body" if "<body" in r.text else "<h1>")
+        assert r.text.rstrip().endswith("<!--/email_off-->"), path

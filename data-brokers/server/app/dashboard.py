@@ -13,14 +13,14 @@ from .access import Denied
 
 log = logging.getLogger("databrokers")
 
-PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!--email_off-->
 <title>Data brokers</title><style>
 body{font:15px system-ui,sans-serif;max-width:60rem;margin:1rem auto;padding:0 1rem}table{border-collapse:collapse;width:100%}
 td,th{border-bottom:1px solid #8884;padding:.3rem;text-align:left;vertical-align:top}pre{white-space:pre-wrap;background:#8881;padding:.6rem}
 .banner{padding:.6rem;border:2px solid #c60}input,select,button{font:inherit;padding:.3rem}:root{color-scheme:light dark}</style>
 <h1>Data brokers</h1><p><a href="/">Approve</a> | <a href="/history">History</a> | <a href="/people">People</a> | <a href="/identities">Addresses</a> | <a href="/audit">Audit</a> | {{ who }}</p>
 {% if dry_run %}<p class="banner">DRY RUN: approving sends nothing.</p>{% else %}<p class="banner">LIVE: approved letters are emailed to brokers.</p>{% endif %}
-{% if message %}<p class="banner">{{ message }}</p>{% endif %}{% block body %}{% endblock %}</html>"""
+{% if message %}<p class="banner">{{ message }}</p>{% endif %}{% block body %}{% endblock %}</html><!--/email_off-->"""
 
 PENDING = """{% extends "page" %}{% block body %}
 <h2>Waiting for your approval ({{ items|length }})</h2>
@@ -106,7 +106,9 @@ env.filters["stamp"] = lambda t: time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime(
 
 HEADERS = {
     "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
-    "X-Frame-Options": "DENY", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "same-origin", "Cache-Control": "no-store",
+    "X-Frame-Options": "DENY", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "same-origin",
+    # no-transform and email_off stop a CDN rewriting addresses, which the CSP would then leave unreadable.
+    "Cache-Control": "no-store, no-transform",
 }
 
 

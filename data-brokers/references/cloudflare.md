@@ -35,6 +35,12 @@ service, or as a container with `network_mode: host`. A bridge-network container
 
 Then `docker compose up -d` in that folder.
 
+## Email addresses showing as "email protected"
+
+Cloudflare's Email Address Obfuscation rewrites addresses in pages, and the dashboard's content policy blocks the
+script that would decode them. The app marks its pages so they are left alone. If addresses are still hidden, turn
+the feature off for `{{DASHBOARD_HOST}}` (Scrape Shield settings or a configuration rule).
+
 ## Check
 
 - A private window at `https://{{DASHBOARD_HOST}}` shows the sign-in; another account is refused.
