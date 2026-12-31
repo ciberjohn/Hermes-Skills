@@ -69,7 +69,7 @@ bearer token (`0600`, 60-day life, auto re-auth on 401).
 Any of these are acceptable ways to hand the PIN to the agent, and they are
 tried most-secure-first. Code and docs agree on this order:
 
-1. `PUREGYM_SECRET_CMD` — any vault CLI (Infisical, Vault, 1Password, SOPS...).
+1. `PUREGYM_SECRET_CMD` — any vault CLI (Proton Pass, Vault, 1Password, SOPS...).
 2. `SECRET_BACKEND=protonpass` — the built-in Proton Pass reader (`pass-secret get <path> <KEY>`).
 3. `PUREGYM_PIN_FILE` — a `0600` file outside the repository.
 4. `PUREGYM_PIN` — an environment variable, last resort.
