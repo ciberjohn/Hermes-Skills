@@ -1,7 +1,9 @@
 """All settings come from the environment. Anything missing closes the door it guards."""
+import json
+import logging
 import os
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 
 @dataclass(frozen=True)
@@ -21,6 +23,8 @@ class Config:
     smtp_user: str = ""
     smtp_pass: str = field(default="", repr=False)
     smtp_from: str = ""
+    # lower-case sender address -> {"host", "port", "user", "pass"}
+    smtp_accounts: dict = field(default_factory=dict, repr=False)
     daily_cap: int = 15
     approval_ttl: int = 24 * 3600
     batch_max: int = 25
@@ -36,13 +40,30 @@ class Config:
                     and self.aud and "@" in self.allowed_email and len(self.csrf_key) >= 32
                     and self.public_origin.startswith("https://"))
 
-    @property
-    def smtp_ready(self) -> bool:
-        return all((self.smtp_host, self.smtp_user, self.smtp_pass, self.smtp_from))
+    def for_sender(self, sender: str):
+        """This config with the mail account that may send as `sender`, or None. No account is ever borrowed."""
+        a = self.smtp_accounts.get(sender.lower())
+        if a:
+            made = replace(self, smtp_host=str(a.get("host", "")), smtp_port=int(a.get("port") or 465),
+                           smtp_user=str(a.get("user", "")), smtp_pass=str(a.get("pass", "")), smtp_from=sender)
+        elif sender.lower() == self.smtp_from.lower():
+            made = self
+        else:
+            return None
+        return made if all((made.smtp_host, made.smtp_user, made.smtp_pass)) else None
 
     @property
-    def sender(self) -> str:
-        return self.smtp_from or "dry-run@example.invalid"
+    def smtp_ready(self) -> bool:
+        return any(self.for_sender(a) for a in [self.smtp_from, *self.smtp_accounts] if a)
+
+
+def accounts(raw: str) -> dict:
+    """SMTP_ACCOUNTS is a JSON object. Unreadable means no accounts, never a guess; the value is not logged."""
+    try:
+        return {k.strip().lower(): dict(v) for k, v in json.loads(raw or "{}").items()}
+    except (ValueError, AttributeError, TypeError):
+        logging.getLogger("databrokers").error("SMTP_ACCOUNTS is not a JSON object of objects; ignored")
+        return {}
 
 
 def load() -> Config:
@@ -62,5 +83,6 @@ def load() -> Config:
         smtp_user=e("SMTP_USER", "").strip(),
         smtp_pass=e("SMTP_PASS", ""),
         smtp_from=e("SMTP_FROM", "").strip(),
+        smtp_accounts=accounts(e("SMTP_ACCOUNTS", "")),
         daily_cap=int(e("DAILY_CAP") or 15),
     )

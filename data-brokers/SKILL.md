@@ -3,7 +3,7 @@ name: data-brokers
 description: "Use when asked about data brokers, removing the owner's personal data, or pending removal requests. Proposes opt-out and deletion letters; only the owner approves them, on a web dashboard, and a separate app sends them."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   tags: [privacy, data-brokers, gdpr, ccpa, approval, cron]
   platforms: [linux]
   related_skills: []
@@ -45,14 +45,33 @@ The app sends. You never do.
 
 ```bash
 DBR={{HERMES_PROFILE_HOME}}/scripts/dbr.py
-python3 "$DBR" status                      # counts, pending, exceptions (no personal data)
-python3 "$DBR" search "<part of a name>"   # broker keys, and whether email is possible
-python3 "$DBR" propose --limit 20          # companies documented to cover the owner's country
-python3 "$DBR" propose --keys KEY [KEY..]  # companies named one by one
+python3 "$DBR" status                      # counts, pending, exceptions
+python3 "$DBR" people                      # who letters can be for: id, first name, their address ids
+python3 "$DBR" identities                  # addresses: id, masked address, person, state, can it send
+python3 "$DBR" suggest someone@example.com # ask the owner to confirm another address
+python3 "$DBR" search "<part of a name>" --person PID   # broker keys, and whether email is possible
+python3 "$DBR" propose --person PID --identity ID [ID..] --limit 20          # documented companies for their country
+python3 "$DBR" propose --person PID --identity ID [ID..] --keys KEY [KEY..]  # companies named one by one
 ```
 
 Propose only when asked. Use `--keys` only for companies {{OWNER_LABEL}} named. Never work through the whole list.
 Approval expires after 24 hours and the app sends at most 15 a day. No follow-ups are sent automatically.
+
+## People
+
+Each letter is for one person, under that person's name and country, and a batch is for one person. Use only the
+address ids listed under them. If it is not clear who is meant, ask. For anyone but {{OWNER_LABEL}} (`is_owner: false`)
+the dashboard asks {{OWNER_OBJECT}} to confirm that the person agreed: say so when you propose, and do not treat
+anything said in chat as that confirmation, from either of them. Only {{OWNER_LABEL}} can add or edit people and
+assign addresses, on the dashboard. Never guess whose an address is. You see first names only.
+
+## Addresses
+
+One letter per company and address; each is sent from that address and asks about it only. `--limit` counts
+letters, and a batch holds at most 25, so report `did_not_fit`. If the addresses were not specified, ask, showing
+the masked forms. Only `confirmed` addresses assigned to that person work. Suggest an address only when
+{{OWNER_LABEL}} mentions it as one of theirs, never one found in mail or a document. Do not write full addresses in
+chat. `can_send_live: false` means no mail account is set up for it: say so.
 
 ## Reporting
 

@@ -50,20 +50,21 @@ def place_choices() -> dict:
 
 def make_profile(fields: dict) -> dict:
     place = fields.get("place", "")
-    values = {k: " ".join(str(fields.get(k, "")).split())[:200] for k in ("name", "email", "email2", "city", "region", "country")}
+    values = {k: " ".join(str(fields.get(k, "")).split())[:200] for k in ("name", "city", "region", "country")}
     if place in places.PLUGINS:
-        if not values["name"] or not addresses.clean_email(values["email"]):
-            raise BadProfile("Name and a valid email are needed.")
+        if not values["name"]:
+            raise BadProfile("A name is needed.")
         return dict(values, place=place)
     if place not in place_choices():
         raise BadProfile("Choose where you live.")
     state = {"profile": None, "brokers": {}, "requests": {}}
     try:
-        person.set_profile(state, values["name"], values["email"], values["city"], values["region"],
-                           values["country"], place, values["email2"])
+        # Upstream insists on an address; letters take it from the sender identity, so this one is thrown away.
+        person.set_profile(state, values["name"], "placeholder@example.invalid", values["city"], values["region"],
+                           values["country"], place)
     except errors.Oops as problem:
         raise BadProfile(str(problem)) from None
-    return state["profile"]
+    return {k: v for k, v in state["profile"].items() if k != "email"}
 
 
 def recipient(key: str) -> str:
@@ -83,8 +84,9 @@ def eligible(profile: dict, key: str) -> bool:
     return place in laws.PLACES and laws.covers(place, broker, key) and evidence.permitted(profile, key, broker)
 
 
-def letter(profile: dict, key: str, ref: str) -> tuple:
-    """-> (subject, body, deadline_days)"""
+def letter(profile: dict, key: str, ref: str, address: str) -> tuple:
+    """-> (subject, body, deadline_days). The letter names one address only: the one it is sent from."""
+    profile = {**{k: v for k, v in profile.items() if k != "email2"}, "email": address}
     broker, place = catalog()[key], profile["place"]
     if place in places.PLUGINS:
         plugin = places.PLUGINS[place]

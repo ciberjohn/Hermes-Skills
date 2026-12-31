@@ -5,13 +5,17 @@ can prepare requests but **only you can approve them**.
 
 ## What It Does
 
-- The agent reads status and proposes letters. It chooses companies only: the recipient and text come from a pinned
-  broker list and its templates.
+- The agent reads status and proposes letters. It chooses the person, their addresses and the companies; the recipient
+  and text come from a pinned broker list and its templates.
 - You read each letter on a web dashboard, behind Cloudflare Access, and approve it.
 - The app holds the mail password and sends only approved items. Approval is bound to the exact sender, recipient,
   subject and body, expires after 24 hours, and is recorded in an append-only, hash-chained audit log.
 - By default only companies with documented coverage of your country are proposed. Others must be named.
 - It starts in **dry run**: nothing is sent until you set `DRY_RUN=false`.
+- It handles several people and several addresses. A batch is for one person; each letter carries that person's name
+  and country, is sent from one of their addresses and asks about that address only.
+- For anyone but yourself, approving requires ticking a statement that the person agreed. It is signed into the
+  approval and written to the audit log. **It is your word only: the app cannot verify it.** Get their agreement first.
 - Chat only notifies. There is no "reply yes to send".
 
 Letter text and the broker list come from [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)
@@ -30,8 +34,20 @@ the network.
 - Whoever controls your Cloudflare account or your sign-in account controls approval.
 - A send interrupted half-way stays `sending`; it is never retried and needs a manual look.
 - Broker addresses can be stale or wrong. Read the recipient before approving.
-- The data volume holds your details and letters unencrypted, and nothing here backs it up.
+- Consent for another person is only your attestation.
+- The data volume holds names, addresses and letters unencrypted, and nothing here backs it up.
 - Nothing here is legal advice, and a sent letter is not a deletion.
+
+## People and addresses
+
+On the dashboard you add **people** (name, city, region, country, place), marking the one that is you, and
+**addresses**, each assigned to one person. An address with no person cannot be used. The agent can list people (id,
+first name, whether it is you, their address ids) and addresses (masked), propose for one person, and suggest an
+address; it cannot add, edit, confirm, assign or remove. Editing a person, or moving an address, voids their unsent
+letters. You can also confirm addresses in bulk from the console, one per line on standard input
+(`docker compose exec -T databrokers python -m app.seed`); they still need assigning on the dashboard.
+
+Writing from an address tells the company that address, which it may not have had. Use the ones that need it.
 
 ## Portugal
 
@@ -101,12 +117,18 @@ Needs Docker with Compose, `openssl`, and a Cloudflare account with a domain.
    ```
    `{{NOTIFY_TARGET}}` is for example `discord:<your DM channel id>`. The job stays silent until the dashboard is
    configured.
-6. Open the dashboard, enter your details, ask your agent to propose, then read and approve in dry run.
+6. Open the dashboard, add yourself (and anyone else who agreed) under **People**, add addresses and assign them,
+   ask your agent to propose, then read and approve in dry run.
 
 ## Going live
 
-Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM` for the dedicated mailbox, set
-`DRY_RUN=false`, run `docker compose up -d`, then propose again. Dry-run items are never sent later.
+Each address is only ever sent from a mail account configured for it. For one address set `SMTP_HOST`, `SMTP_PORT`,
+`SMTP_USER`, `SMTP_PASS` and `SMTP_FROM`. For several, set `SMTP_ACCOUNTS` (see `server/.env.example`), one entry per
+address. The login must be allowed to send as that address: check any alias first, because some providers silently
+replace the sender. Only password SMTP is supported, not OAuth, so providers that require OAuth cannot be used for
+live sending. A mail password opens the whole mailbox.
+
+Then set `DRY_RUN=false`, run `docker compose up -d`, and propose again. Dry-run items are never sent later.
 
 ## What's included
 

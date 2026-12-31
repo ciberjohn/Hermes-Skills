@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The agent's client: status, search, propose. The app offers this token nothing else.
+"""The agent's client: status, people, search, identities, suggest, propose. The app offers this token nothing else.
 
 Settings are read from data/databrokers.env in the Hermes profile home that holds this script
 (or from the file named by DATABROKERS_CONFIG): AGENT_TOKEN, and optionally API_URL, DASHBOARD_URL, HOST_LABEL.
@@ -47,18 +47,31 @@ def main():
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("status")
-    sub.add_parser("search").add_argument("text")
+    search = sub.add_parser("search")
+    search.add_argument("text")
+    search.add_argument("--person", type=int, default=0)
+    sub.add_parser("people")
+    sub.add_parser("identities")
+    sub.add_parser("suggest").add_argument("address")
     propose = sub.add_parser("propose")
+    propose.add_argument("--person", type=int, required=True)
+    propose.add_argument("--identity", type=int, nargs="+", required=True)
     propose.add_argument("--limit", type=int, default=20)
     propose.add_argument("--match", default="")
     propose.add_argument("--keys", nargs="+", default=[])
     a = parser.parse_args()
     if a.command == "status":
         out = call("/v1/status")
+    elif a.command == "people":
+        out = call("/v1/people")
+    elif a.command == "identities":
+        out = call("/v1/identities")
+    elif a.command == "suggest":
+        out = call("/v1/identities/suggest", {"address": a.address})
     elif a.command == "search":
-        out = call("/v1/brokers?q=" + urllib.parse.quote(a.text))
+        out = call("/v1/brokers?q=" + urllib.parse.quote(a.text) + "&person=" + str(a.person))
     else:
-        out = call("/v1/batches", {"limit": a.limit, "match": a.match, "broker_keys": a.keys})
+        out = call("/v1/batches", {"person_id": a.person, "limit": a.limit, "match": a.match, "broker_keys": a.keys, "identity_ids": a.identity})
     print(json.dumps(out, indent=1))
     return 1 if "error" in out else 0
 

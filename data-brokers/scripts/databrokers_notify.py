@@ -29,6 +29,10 @@ def decide(status, seen, now, link):
     if fresh:
         lines.append(f"Data brokers: {len(fresh)} item(s) need you (failed, void, refused, bounced, ID demand or overdue). {link}/history")
     seen["exceptions"] = keys
+    suggested = sorted(i["id"] for i in status.get("identities", []) if i["status"] == "suggested")
+    if set(suggested) - set(seen.get("suggested", [])):
+        lines.append(f"Data brokers: {len(suggested)} suggested address(es) wait for you to confirm or remove. {LINK}/identities")
+    seen["suggested"] = suggested
     week = time.strftime("%G-%V", time.gmtime(now))
     if seen.get("week") != week:
         if not lines and not batches:
